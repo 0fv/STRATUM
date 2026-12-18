@@ -1,0 +1,32 @@
+STRATUM 0.32.12 · 2026-12-17
+
+Western and Chinese constellation segments are separate CC BY-SA 4.0
+data layers. https://creativecommons.org/licenses/by-sa/4.0/
+Full text in CC-BY-SA-4.0.txt. Source inputs in fixtures/constellations.
+The app uses only line definitions, not the illustrations or star maps.
+
+Stellarium v24.4 · Stellarium team
+https://github.com/Stellarium/stellarium/tree/v24.4/skycultures/modern
+https://github.com/Stellarium/stellarium/tree/v24.4/skycultures/chinese
+Original constellationship.fab and info.ini files are preserved for each
+culture. The Modern directory also lists the Free Art License
+(https://artlibre.org/licence/lal/en/). No artwork is used.
+
+Chinese sky culture credits include Karrie Berglund of Digitalis Education
+Solutions, Inc., the Hong Kong Space Museum maps, additions by Sun Shuwei,
+the star chart and catalogue of Yi Shitong, and collation by Liu Chunbin.
+See the Chinese directory's description.en.utf8 for historical details.
+
+The endpoints were resolved by STRATUM using David Nash / Astronexus,
+AT-HYG v3.2, CC BY-SA 4.0. See AT-HYG-ACKNOWLEDGMENTS.txt.
+https://github.com/astronexus/ATHYG-Database/tree/650346e2bc57f664eb411bc5f44ffd94b8006af2
+sky_layers.py pairs HIP identifiers, converts hours to degrees and encodes
+J2000 segment endpoints in big-endian single precision. Three multiple
+systems missing their HIP identifiers use a component for plotting:
+HIP 55203, Xi UMa (AT-HYG 1175645), HIP 78727, Xi Sco (1578146) and
+HIP 115125, 94 Aqr (2498777). These are display approximations.
+The guide-star catalogue and plate-solving indexes do not use these substitutions.
+
+Boundaries remain an independent layer from KStars cbounds.dat. See the
+separate KStars-Debian-copyright and GPL-2.0.txt. KStars-cultures.txt
+records historical credits for the previous overlays.

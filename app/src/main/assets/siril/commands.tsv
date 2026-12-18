@@ -1,0 +1,183 @@
+addwcs	addwcs [filename [-flip]]
+asinh	asinh [-human] stretch { [offset] [-clipmode=] }
+autoghs	autoghs [-linked] shadowsclip stretchamount [-b=] [-hp=] [-lp=] [-clipmode=]
+autostretch	autostretch [-linked] [shadowsclip [targetbg]]
+bg	bg
+bgnoise	bgnoise
+binxy	binxy coefficient [-sum]
+boxselect	boxselect [-clear] [x y width height]
+calibrate	calibrate sequencename [-bias=filename] [-dark=filename] [-flat=filename] [-cc=dark [siglo sighi] || -cc=bpm bpmfile] [-cfa] [-debayer] [-fix_xtrans] [-equalize_cfa] [-opt[=exp]] [-all] [-prefix=] [-fitseq]
+calibrate_single	calibrate_single imagename [-bias=filename] [-dark=filename] [-flat=filename] [-cc=dark [siglo sighi] || -cc=bpm bpmfile] [-cfa] [-debayer] [-fix_xtrans] [-equalize_cfa] [-opt[=exp]] [-prefix=]
+capabilities	capabilities
+catquery	catquery [limit_magnitude] [-cat=] [-ra=] [-dec=] [-radius=] [-obscode=] [-out=filename]
+catsearch	catsearch name
+ccm	ccm m00 m01 m02 m10 m11 m12 m20 m21 m22 [gamma]
+cd	cd directory
+cdg	cdg
+clahe	clahe cliplimit tileSize
+close	close
+conesearch	conesearch [limit_magnitude] [-cat=] [-phot] [-obscode=] [-tag={on|off}] [-log={on|off}] [-trix=] [-out=]
+convert	convert basename [-debayer] [-fitseq] [-ser] [-start=index] [-out=]
+convertraw	convertraw basename [-debayer] [-fitseq] [-ser] [-start=index] [-out=]
+cosme	cosme [filename].lst
+cosme_cfa	cosme_cfa [filename].lst
+crop	crop [x y width height]
+denoise	denoise [-nocosmetic] [-mod=m] [ -vst | -da3d | -sos=n [-rho=r] ] [-indep]
+dumpheader	dumpheader
+entropy	entropy
+epf	epf [-guided] [-d=] [-si=] [-ss=] [-mod=] [-guideimage=]
+exit	exit
+extract	extract NbPlans
+extract_Green	extract_Green
+extract_Ha	extract_Ha [-upscale]
+extract_HaOIII	extract_HaOIII [-resample=]
+fdiv	fdiv filename scalar
+ffill	ffill value [x y width height]
+fftd	fftd modulus phase
+ffti	ffti modulus phase
+fill	fill value [x y width height]
+find_cosme	find_cosme cold_sigma hot_sigma
+find_cosme_cfa	find_cosme_cfa cold_sigma hot_sigma
+find_hot	find_hot filename cold_sigma hot_sigma
+findcompstars	findcompstars star_name [-narrow|-wide] [-catalog={nomad|apass}] [-dvmag=3] [-dbv=0.5] [-emag=0.03] [-out=nina_file.csv]
+findstar	findstar [-out=] [-layer=] [-maxstars=]
+fix_xtrans	fix_xtrans
+fixbanding	fixbanding amount sigma [-vert[ical]]
+fmedian	fmedian ksize modulation
+fmul	fmul scalar
+gauss	gauss sigma
+get	get { -a | -A | variable }
+getref	getref sequencename
+ght	ght -D= [-B=] [-LP=] [-SP=] [-HP=] [-clipmode=] [-human | -even | -independent | -sat] [channels]
+grey_flat	grey_flat
+help	help [command]
+histo	histo channel (channel=0, 1, 2 with 0: red, 1: green, 2: blue)
+iadd	iadd filename
+icc_assign	icc_assign profile
+icc_convert_to	icc_convert_to profile [intent]
+icc_remove	icc_remove
+idiv	idiv filename
+imul	imul filename
+invght	invght -D= [-B=] [-LP=] [-SP=] [-HP=] [-clipmode=] [-human | -even | -independent | -sat] [channels]
+invmodasinh	invmodasinh -D= [-LP=] [-SP=] [-HP=] [-clipmode=] [-human | -even | -independent | -sat] [channels]
+invmtf	invmtf low mid high [channels]
+isub	isub filename
+jsonmetadata	jsonmetadata FITS_file [-stats_from_loaded] [-nostats] [-out=]
+light_curve	light_curve sequencename channel [-autoring] { -at=x,y | -wcs=ra,dec } { -refat=x,y | -refwcs=ra,dec } ...  /  light_curve sequencename channel [-autoring] -ninastars=file
+limit	limit { -clip | -posrescale | -rescale }
+linear_match	linear_match reference low high
+link	link basename [-date] [-start=index] [-out=]
+linstretch	linstretch -BP= [-sat] [-clipmode=] [channels] [-clipmode=]
+livestack	livestack filename
+load	load filename[.ext]
+log	log
+makepsf	makepsf clear  /  makepsf load filename  /  makepsf save [filename]  /  makepsf blind [-l0] [-si] [-multiscale] [-lambda=] [-comp=] [-ks=] [-savepsf=]  /  makepsf stars [-sym] [-ks=] [-savepsf=]  /  makepsf manual { -gaussian | -moffat | -disc | -airy } [-fwhm=] [-angle=] [-ratio=] [-beta=] [-dia=] [-fl=] [-wl=] [-pixelsize=] [-obstruct=] [-ks=] [-savepsf=]
+merge	merge sequence1 sequence2 [sequence3 ...] output_sequence
+merge_cfa	merge_cfa file_CFA0 file_CFA1 file_CFA2 file_CFA3 bayerpattern
+mirrorx	mirrorx [-bottomup]
+mirrorx_single	mirrorx_single image
+mirrory	mirrory
+modasinh	modasinh -D= [-LP=] [-SP=] [-HP=] [-clipmode=] [-human | -even | -independent | -sat] [channels]
+mtf	mtf low mid high [channels]
+neg	neg
+nozero	nozero level
+offline	offline
+offset	offset value
+online	online
+parse	parse str [-r]
+pcc	pcc [-limitmag=[+-]] [-catalog=] [-bgtol=lower,upper]
+platesolve	platesolve [-force] [image_center_coords] [-focal=] [-pixelsize=]  /  platesolve ... [-noflip] [-downscale] [-order=] [-radius=] [-disto=]  /  platesolve ... [-limitmag=[+-]] [-catalog=] [-nocrop]  /  platesolve ... [-localasnet [-blindpos] [-blindres]]
+pm	pm "expression" [-rescale [low] [high]] [-nosum]
+profile	profile -from=x,y -to=x,y [-tri] [-cfa] [-arcsec] { [-savedat] | [-filename=] } [-layer=] [-width=] [-spacing=] ["-title=My Plot"]
+psf	psf [channel]
+pwd	pwd
+pyscript	pyscript [-async] scriptname.py [script_argv]
+register	register sequencename [-2pass] [-selected] [-prefix=] [-scale=]  /  register sequencename ... [-layer=] [-transf=] [-minpairs=] [-maxstars=] [-nostarlist] [-disto=]  /  register sequencename ... [-interp=] [-noclamp]  /  register sequencename ... [-drizzle [-pixfrac=] [-kernel=] [-flat=]]
+requires	requires min_version [obsolete_version]
+resample	resample { factor | -width= | -height= | -maxdim= } [-interp=] [-noclamp]
+rgbcomp	rgbcomp red green blue [-out=result_filename] [-nosum]  /  rgbcomp -lum=image { rgb_image | red green blue } [-out=result_filename] [-nosum]
+rgradient	rgradient xc yc dR dalpha
+rl	rl [-loadpsf=] [-alpha=] [-iters=] [-stop=] [-gdstep=] [-tv] [-fh] [-mul]
+rmgreen	rmgreen [-nopreserve] [type] [amount]
+rotate	rotate degree [-nocrop] [-interp=] [-noclamp]
+rotatePi	rotatePi
+satu	satu amount [background_factor [hue_range_index]]
+save	save filename [-chksum]
+savebmp	savebmp filename
+savejpg	savejpg filename [quality]
+savejxl	savejxl filename [-effort=] [-quality=] [-8bit]
+savepng	savepng filename
+savepnm	savepnm filename
+savetif	savetif filename [-astro] [-deflate]
+savetif32	savetif32 filename [-astro] [-deflate]
+savetif8	savetif8 filename [-astro] [-deflate]
+sb	sb [-loadpsf=] [-alpha=] [-iters=]
+select	select sequencename from to
+seqapplyreg	seqapplyreg sequencename [-prefix=] [-scale=] [-layer=] [-framing=]  /  seqapplyreg sequencename ... [-interp=] [-noclamp]  /  seqapplyreg sequencename ... [-drizzle [-pixfrac=] [-kernel=] [-flat=]]  /  seqapplyreg sequencename ... [-filter-fwhm=value[%|k]] [-filter-wfwhm=value[%|k]] [-filter-round=value[%|k]] [-filter-bkg=value[%|k]] [-filter-nbstars=value[%|k]] [-filter-quality=value[%|k]] [-filter-incl[uded]]
+seqccm	seqccm sequencename [-prefix=]
+seqclean	seqclean sequencename [-reg] [-stat] [-sel]
+seqcosme	seqcosme sequencename [filename].lst [-prefix=]
+seqcosme_cfa	seqcosme_cfa sequencename [filename].lst [-prefix=]
+seqcrop	seqcrop sequencename x y width height [-prefix=]
+seqextract_Green	seqextract_Green sequencename [-prefix=]
+seqextract_Ha	seqextract_Ha sequencename [-prefix=] [-upscale]
+seqextract_HaOIII	seqextract_HaOIII sequencename [-resample=]
+seqfind_cosme	seqfind_cosme sequencename cold_sigma hot_sigma [-prefix=]
+seqfind_cosme_cfa	seqfind_cosme_cfa sequencename cold_sigma hot_sigma [-prefix=]
+seqfindstar	seqfindstar sequencename [-layer=] [-maxstars=]
+seqfixbanding	seqfixbanding sequencename amount sigma [-prefix=] [-vert[ical]]
+seqght	seqght sequence -D= [-B=] [-LP=] [-SP=] [-HP=] [-clipmode=] [-human | -even | -independent | -sat] [channels] [-prefix=]
+seqheader	seqheader sequencename keyword [keyword2 ...] [-sel] [-out=file.csv]
+seqinvght	seqinvght sequence -D= [-B=] [-LP=] [-SP=] [-HP=] [-clipmode=] [-human | -even | -independent | -sat] [channels] [-prefix=]
+seqinvmodasinh	seqinvmodasinh sequence -D= [-LP=] [-SP=] [-HP=] [-clipmode=] [-human | -even | -independent | -sat] [channels] [-prefix=]
+seqlinstretch	seqlinstretch sequence -BP= [channels] [-sat] [-prefix=]
+seqmerge_cfa	seqmerge_cfa sequencename0 sequencename1 sequencename2 sequencename3 bayerpattern [-prefixout=]
+seqmodasinh	seqmodasinh sequence -D= [-LP=] [-SP=] [-HP=] [-clipmode=] [-human | -even | -independent | -sat] [channels] [-prefix=]
+seqmtf	seqmtf sequencename low mid high [channels] [-prefix=]
+seqprofile	seqprofile sequence -from=x,y -to=x,y [-tri] [-cfa] [-arcsec] [-savedat] [-layer=] [-width=] [-spacing=] [ {-xaxis=wavelength | -xaxis=wavenumber } ] [{-wavenumber1= | -wavelength1=} -wn1at=x,y {-wavenumber2= | -wavelength2=} -wn2at=x,y] ["-title=My Plot"]
+seqpsf	seqpsf sequencename [channel] [{ -at=x,y | -wcs=ra,dec }] [-followstar]
+seqplatesolve	seqplatesolve sequencename [image_center_coords] [-focal=] [-pixelsize=]  /  seqplatesolve sequencename ... [-downscale] [-order=] [-radius=] [-force] [-noreg] [-disto=]  /  seqplatesolve sequencename ... [-limitmag=[+-]] [-catalog=] [-nocrop] [-nocache]  /  seqplatesolve sequencename ... [-localasnet [-blindpos] [-blindres]]
+seqresample	seqresample sequencename { -scale= | -width= | -height= } [-interp=] [-prefix=]
+seqrl	seqrl sequencename [-loadpsf=] [-alpha=] [-iters=] [-stop=] [-gdstep=] [-tv] [-fh] [-mul]
+seqsb	seqsb sequencename [-loadpsf=] [-alpha=] [-iters=]
+seqsplit_cfa	seqsplit_cfa sequencename [-prefix=]
+seqstarnet	seqstarnet sequencename [-stretch] [-upscale] [-stride=value] [-nostarmask]
+seqstat	seqstat sequencename output_file [option] [-cfa]
+seqsubsky	seqsubsky sequencename { -rbf | degree } [-nodither] [-samples=20] [-tolerance=1.0] [-smooth=0.5] [-prefix=]
+seqtilt	seqtilt sequencename
+sequpdate_key	sequpdate_key sequencename key value [keycomment]  /  sequpdate_key sequencename -delete key  /  sequpdate_key sequencename -modify key newkey  /  sequpdate_key sequencename -comment comment
+seqwiener	wiener sequencename [-loadpsf=] [-alpha=]
+set	set { -import=inifilepath | variable=value }
+set16bits	set16bits
+set32bits	set32bits
+setcompress	setcompress 0/1 [-type=] [q]
+setcpu	setcpu number
+setext	setext extension
+setfindstar	setfindstar [reset] [-radius=] [-sigma=] [-roundness=] [-focal=] [-pixelsize=] [-convergence=] [ [-gaussian] | [-moffat] ] [-minbeta=] [-relax=on|off] [-minA=] [-maxA=] [-maxR=]
+setmem	setmem ratio
+setphot	setphot [-inner=20] [-outer=30] [-aperture=10] [-dyn_ratio=4.0] [-gain=2.3] [-min_val=0] [-max_val=60000]
+setref	setref sequencename image_number
+spcc	spcc [-limitmag=[+-]] [ { -monosensor= [ -rfilter= ] [-gfilter=] [-bfilter=] | -oscsensor= [-oscfilter=] [-osclpf=] } ] [-whiteref=] [ -narrowband [-rwl=] [-gwl=] [-bwl=] [-rbw=] [-gbw=] [-bbw=] ] [-bgtol=lower,upper] [ -atmos [-obsheight=] { [-pressure=] | [-slp=] } ]
+spcc_list	spcc_list { oscsensor | monosensor | redfilter | greenfilter | bluefilter | oscfilter | osclpf | whiteref }
+split	split file1 file2 file3 [-hsl | -hsv | -lab]
+split_cfa	split_cfa
+stack	stack seqfilename  /  stack seqfilename { sum | min | max } [-output_norm] [-out=filename] [-maximize] [-upscale] [-32b]  /  stack seqfilename { med | median } [-nonorm, -norm=] [-fastnorm] [-rgb_equal] [-output_norm] [-out=filename] [-32b]  /  stack seqfilename { rej | mean } [rejection type] [sigma_low sigma_high]  [-rejmap[s]] [-nonorm, -norm=] [-fastnorm] [-overlap_norm] [-weight={noise|wfwhm|nbstars|nbstack}] [-feather=] [-rgb_equal] [-output_norm] [-out=filename] [-maximize] [-upscale] [-32b]
+stackall	stackall  /  stackall { sum | min | max } [-maximize] [-upscale] [-32b]  /  stackall { med | median } [-nonorm, norm=] [-32b]  /  stackall { rej | mean } [rejection type] [sigma_low sigma_high] [-nonorm, norm=] [-overlap_norm] [-weight={noise|wfwhm|nbstars|nbstack}] [-feather=] [-rgb_equal] [-out=filename] [-maximize] [-upscale] [-32b]
+starnet	starnet [-stretch] [-upscale] [-stride=value] [-nostarmask]
+start_ls	start_ls [-dark=filename] [-flat=filename] [-rotate] [-32bits]
+stat	stat [-cfa] [main]
+stop_ls	stop_ls
+subsky	subsky { -rbf | degree } [-dither] [-samples=20] [-tolerance=1.0] [-smooth=0.5] [-existing]
+synthstar	synthstar
+threshlo	threshlo level
+threshhi	threshi level
+thresh	thresh lo hi
+trixel	trixel [-p]
+unclipstars	unclipstars
+unpurple	unpurple [-starmask] [-blue=value] [-thresh=value]
+unselect	unselect sequencename from to
+unsharp	unsharp sigma multi
+update_key	update_key key value [keycomment]  /  update_key -delete key  /  update_key -modify key newkey  /  update_key -comment comment
+wavelet	wavelet nbr_layers type
+wiener	wiener [-loadpsf=] [-alpha=]
+wrecons	wrecons c1 c2 c3 ...

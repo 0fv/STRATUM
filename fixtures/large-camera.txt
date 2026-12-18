@@ -1,0 +1,196 @@
+
+--- 0.4 base ---
+
+5 drivers linked
+synced
+calibrated (Star(x=0.002669644180585692, y=-5.719609352695443E-6, flux=0.0, hfr=0.0), Star(x=1.4945764163135778E-4, y=0.0030587380776478314, flux=0.0, hfr=0.0))
+idle guide ms n=4 median=3608.0 p95=3644.0 max=3644.0
+start 6248x4176
+shot 1 bytes=52191360 rx=8517 ready=8769 ms 1562x1044 bin=4.0 stars=71 guide=true
+solve 106 ms RA=10.6837 DEC=41.2669
+overlap WCS 68 ms RA=10.6837 active=true
+shot 2 bytes=52191360 rx=15627 ready=16398 ms 1562x1044 bin=4.0 stars=72 guide=true
+solve 120 ms RA=10.6835 DEC=41.2670
+guide ms n=4 median=8745.0 p95=14470.0 max=14470.0 tail=2529
+UI ms n=292 median=21.1 p95=82.9 max=995.7 over100=10
+start 8000x7500
+shot 1 bytes=120006720 rx=26864 ready=27244 ms 2000x1875 bin=4.0 stars=100 guide=false
+guide ms n=2 median=2031.0 p95=2031.0 max=2031.0 tail=24217
+UI ms n=472 median=18.2 p95=54.8 max=467.4 over100=10
+[GUIDE  /  Timed out waiting for 15000 ms, WCS   α 10.68351°   δ 41.26701°, Blind solve   1/1    index-4109.fits, WCS   α 10.68372°   δ 41.26688°, Blind solve   1/1    index-4109.fits]
+java.lang.IllegalStateException: [GUIDE  /  Timed out waiting for 15000 ms, WCS   α 10.68351°   δ 41.26701°, Blind solve   1/1    index-4109.fits, WCS   α 10.68372°   δ 41.26688°, Blind solve   1/1    index-4109.fits]
+	at sky.stratum.LargeKt$large$2.invokeSuspend(Large.kt:79)
+	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:33)
+	at kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:108)
+	at kotlinx.coroutines.EventLoopImplBase.processNextEvent(EventLoop.common.kt:280)
+	at kotlinx.coroutines.BlockingCoroutine.joinBlocking(Builders.kt:85)
+	at kotlinx.coroutines.BuildersKt__BuildersKt.runBlocking(Builders.kt:59)
+	at kotlinx.coroutines.BuildersKt.runBlocking(Unknown Source:1)
+	at kotlinx.coroutines.BuildersKt__BuildersKt.runBlocking$default(Builders.kt:38)
+	at kotlinx.coroutines.BuildersKt.runBlocking$default(Unknown Source:1)
+	at sky.stratum.Probe.onStart(Probe.kt:86)
+	at android.app.Instrumentation$InstrumentationThread.run(Instrumentation.java:2594)
+
+
+--- split main only ---
+
+5 drivers linked
+synced
+calibrated (Star(x=0.0025065415702243852, y=-2.2797156449449573E-4, flux=0.0, hfr=0.0), Star(x=1.5746545750687347E-4, y=0.003078236356944501, flux=0.0, hfr=0.0))
+idle guide ms n=4 median=1607.0 p95=2719.0 max=2719.0
+start 6248x4176
+shot 1 bytes=52191360 rx=11731 ready=12121 ms 1562x1044 bin=4.0 stars=71 guide=true
+solve 293 ms RA=10.6826 DEC=41.2670
+overlap WCS 12 ms RA=10.6826 active=true
+shot 2 bytes=52191360 rx=10033 ready=10215 ms 1562x1044 bin=4.0 stars=71 guide=true
+solve 19 ms RA=10.6825 DEC=41.2670
+guide ms n=3 median=1561.0 p95=10297.0 max=10297.0 tail=12757
+UI ms n=249 median=17.4 p95=35.1 max=83.1 over100=0
+start 8000x7500
+shot 1 bytes=120006720 rx=22010 ready=22501 ms 2000x1875 bin=4.0 stars=100 guide=true
+solve 48 ms RA=10.6829 DEC=41.2671
+overlap WCS 6 ms RA=10.6829 active=true
+shot 2 bytes=120006720 rx=24060 ready=24431 ms 2000x1875 bin=4.0 stars=100 guide=true
+solve 25 ms RA=10.6829 DEC=41.2671
+guide ms none tail=63058
+UI ms n=896 median=17.6 p95=40.7 max=453.3 over100=6
+[WCS   α 10.68290°   δ 41.26710°, Blind solve   1/1    index-4109.fits, WCS   α 10.68290°   δ 41.26710°, Blind solve   1/1    index-4109.fits, WCS   α 10.68290°   δ 41.26710°]
+
+--- split both ---
+
+5 drivers linked
+synced
+calibrated (Star(x=0.0024820411156858883, y=-6.872635561160222E-5, flux=0.0, hfr=0.0), Star(x=1.6077675534256742E-4, y=0.0030955130748153577, flux=0.0, hfr=0.0))
+idle guide ms n=4 median=1505.0 p95=1529.0 max=1529.0
+start 6248x4176
+shot 1 bytes=52191360 rx=8815 ready=9069 ms 1562x1044 bin=4.0 stars=71 guide=true
+solve 208 ms RA=10.6827 DEC=41.2670
+overlap WCS 15 ms RA=10.6827 active=true
+shot 2 bytes=52191360 rx=11402 ready=11756 ms 1562x1044 bin=4.0 stars=71 guide=true
+solve 100 ms RA=10.6825 DEC=41.2670
+guide ms n=16 median=1503.0 p95=1756.0 max=1756.0 tail=559
+UI ms n=280 median=17.6 p95=30.5 max=53.1 over100=0
+start 8000x7500
+shot 1 bytes=120006720 rx=23631 ready=24255 ms 2000x1875 bin=4.0 stars=100 guide=true
+solve 40 ms RA=10.6826 DEC=41.2675
+overlap WCS 6 ms RA=10.6826 active=true
+shot 2 bytes=120006720 rx=24438 ready=24790 ms 2000x1875 bin=4.0 stars=100 guide=true
+solve 137 ms RA=10.6830 DEC=41.2678
+guide ms n=33 median=1533.0 p95=1933.0 max=2282.0 tail=281
+UI ms n=1002 median=17.6 p95=28.0 max=164.9 over100=1
+[WCS   α 10.68302°   δ 41.26777°, Blind solve   1/1    index-4109.fits, WCS   α 10.68262°   δ 41.26752°, Blind solve   1/1    index-4109.fits, WCS   α 10.68262°   δ 41.26752°]
+
+--- reuse guide tablet ---
+
+5 drivers linked
+synced
+calibrated (Star(x=0.002593783651904687, y=6.710324197592854E-5, flux=0.0, hfr=0.0), Star(x=5.525563647972831E-5, y=0.0028173633985877585, flux=0.0, hfr=0.0))
+idle guide ms n=4 median=1346.0 p95=1578.0 max=1578.0
+start 6248x4176
+shot 1 bytes=52191360 rx=7701 ready=7998 ms 1562x1044 bin=4.0 stars=72 guide=true
+solve 301 ms RA=10.6831 DEC=41.2669
+overlap WCS 25 ms RA=10.6831 active=true
+shot 2 bytes=52191360 rx=11235 ready=11408 ms 1562x1044 bin=4.0 stars=71 guide=true
+solve 31 ms RA=10.6827 DEC=41.2670
+guide ms n=15 median=1516.0 p95=1760.0 max=1760.0 tail=133
+UI ms n=276 median=17.5 p95=28.4 max=64.6 over100=0
+start 8000x7500
+shot 1 bytes=120006720 rx=29125 ready=29682 ms 2000x1875 bin=4.0 stars=100 guide=true
+solve 19 ms RA=10.6830 DEC=41.2672
+overlap WCS 5 ms RA=10.6830 active=true
+shot 2 bytes=120006720 rx=36291 ready=36727 ms 2000x1875 bin=4.0 stars=100 guide=true
+solve 141 ms RA=10.6837 DEC=41.2677
+guide ms n=35 median=1744.0 p95=2948.0 max=5894.0 tail=604
+UI ms n=1154 median=18.3 p95=54.3 max=1322.6 over100=16
+[WCS   α 10.68368°   δ 41.26773°, Blind solve   1/1    index-4109.fits, WCS   α 10.68295°   δ 41.26719°, Blind solve   1/1    index-4109.fits, WCS   α 10.68295°   δ 41.26719°]
+
+--- reuse guide phone ---
+
+5 drivers linked
+synced
+calibrated (Star(x=0.0024694167852062636, y=7.554421454750581E-5, flux=0.0, hfr=0.0), Star(x=1.4724780782552217E-4, y=0.00293753638807334, flux=0.0, hfr=0.0))
+idle guide ms n=4 median=1422.0 p95=1637.0 max=1637.0
+start 6248x4176
+shot 1 bytes=52191360 rx=10565 ready=10753 ms 1562x1044 bin=4.0 stars=72 guide=true
+solve 232 ms RA=10.6834 DEC=41.2669
+overlap WCS 37 ms RA=10.6834 active=true
+shot 2 bytes=52191360 rx=11933 ready=12147 ms 1562x1044 bin=4.0 stars=71 guide=true
+solve 60 ms RA=10.6831 DEC=41.2672
+guide ms n=16 median=1471.0 p95=3102.0 max=3102.0 tail=466
+UI ms n=269 median=17.4 p95=46.6 max=510.7 over100=1
+start 8000x7500
+shot 1 bytes=120006720 rx=21083 ready=21822 ms 2000x1875 bin=4.0 stars=100 guide=true
+solve 82 ms RA=10.6833 DEC=41.2674
+overlap WCS 70 ms RA=10.6833 active=true
+shot 2 bytes=120006720 rx=22220 ready=22841 ms 2000x1875 bin=4.0 stars=100 guide=true
+solve 18 ms RA=10.6837 DEC=41.2679
+guide ms n=31 median=1519.0 p95=1800.0 max=1874.0 tail=1146
+UI ms n=911 median=17.5 p95=30.1 max=169.6 over100=6
+[WCS   α 10.68367°   δ 41.26785°, Blind solve   1/1    index-4109.fits, WCS   α 10.68328°   δ 41.26740°, Blind solve   1/1    index-4109.fits, WCS   α 10.68328°   δ 41.26740°]
+
+--- 0.5 tablet ---
+
+5 drivers linked
+synced
+calibrated (Star(x=0.0025748409754077243, y=6.462167076267634E-5, flux=0.0, hfr=0.0), Star(x=1.3197850873595485E-4, y=0.0027591382684780683, flux=0.0, hfr=0.0))
+idle guide ms n=4 median=1482.0 p95=1489.0 max=1489.0
+start 6248x4176
+shot 1 bytes=52191360 rx=9269 ready=9447 ms 1562x1044 bin=4.0 stars=72 guide=true
+solve 528 ms RA=10.6830 DEC=41.2669
+overlap WCS 60 ms RA=10.6830 active=true
+shot 2 bytes=52191360 rx=18816 ready=19373 ms 1562x1044 bin=4.0 stars=71 guide=true
+solve 51 ms RA=10.6827 DEC=41.2670
+guide ms n=16 median=1719.0 p95=3669.0 max=3669.0 tail=440
+UI ms n=400 median=23.7 p95=89.9 max=307.9 over100=18
+start 8000x7500
+shot 1 bytes=120006720 rx=29765 ready=30375 ms 2000x1875 bin=4.0 stars=100 guide=true
+solve 68 ms RA=10.6831 DEC=41.2675
+overlap WCS 28 ms RA=10.6831 active=true
+shot 2 bytes=120006720 rx=31959 ready=32726 ms 2000x1875 bin=4.0 stars=100 guide=true
+solve 54 ms RA=10.6837 DEC=41.2680
+guide ms n=35 median=1820.0 p95=2630.0 max=2997.0 tail=457
+UI ms n=1217 median=20.5 p95=52.6 max=526.6 over100=17
+[WCS   α 10.68369°   δ 41.26797°, Blind solve   1/1    index-4109.fits, WCS   α 10.68312°   δ 41.26751°, Blind solve   1/1    index-4109.fits, WCS   α 10.68312°   δ 41.26751°]
+
+--- 0.5 phone ---
+
+5 drivers linked
+synced
+calibrated (Star(x=0.0023674201401562415, y=-9.792354884439192E-6, flux=0.0, hfr=0.0), Star(x=1.2692057546647106E-4, y=0.0030200697704465254, flux=0.0, hfr=0.0))
+idle guide ms n=4 median=1533.0 p95=1537.0 max=1537.0
+start 6248x4176
+shot 1 bytes=52191360 rx=9425 ready=9659 ms 1562x1044 bin=4.0 stars=72 guide=true
+solve 134 ms RA=10.6833 DEC=41.2669
+overlap WCS 57 ms RA=10.6833 active=true
+shot 2 bytes=52191360 rx=10658 ready=10813 ms 1562x1044 bin=4.0 stars=71 guide=true
+solve 39 ms RA=10.6833 DEC=41.2670
+guide ms n=17 median=1298.0 p95=2021.0 max=2021.0 tail=290
+UI ms n=256 median=17.5 p95=28.8 max=80.2 over100=0
+start 8000x7500
+shot 1 bytes=120006720 rx=22533 ready=22884 ms 2000x1875 bin=4.0 stars=100 guide=true
+solve 6 ms RA=10.6836 DEC=41.2674
+overlap WCS 3 ms RA=10.6836 active=true
+shot 2 bytes=120006720 rx=19746 ready=20314 ms 2000x1875 bin=4.0 stars=100 guide=true
+solve 148 ms RA=10.6844 DEC=41.2677
+guide ms n=29 median=1522.0 p95=1925.0 max=2319.0 tail=1082
+UI ms n=875 median=17.6 p95=35.8 max=241.9 over100=7
+[WCS   α 10.68437°   δ 41.26775°, Blind solve   1/1    index-4109.fits, WCS   α 10.68361°   δ 41.26743°, Blind solve   1/1    index-4109.fits, WCS   α 10.68361°   δ 41.26743°]
+CoreTest > nonzeroPole PASSED
+CoreTest > meridian PASSED
+CoreTest > nativeCatalog PASSED
+CoreTest > live PASSED
+CoreTest > proto PASSED
+CoreTest > stars PASSED
+CoreTest > refuseFlatFocus PASSED
+CoreTest > solution PASSED
+BlindTest > independentSkyFields PASSED
+BlindTest > noHints PASSED
+IndexTest > manifest PASSED
+IndexTest > resumeAndRestart PASSED
+IndexTest > rejectCorruptIndex PASSED
+PerformanceTest > stretchMatchesAndPreservesFrame PASSED
+PerformanceTest > statisticsMatchOriginal PASSED
+PolarTest > knobsAndTracking PASSED
+PolarTest > rejectHazards PASSED
+StarRegressionTest > centroidAndHfrRegression PASSED
+TransferTest > fragmentedBase64 PASSED

@@ -1,0 +1,25 @@
+* text=auto
+gradlew text eol=lf
+*.sh text eol=lf
+*.bat text eol=crlf
+*.so binary
+*.jar binary
+*.fits binary
+*.fit binary
+*.bin binary
+*.ttf binary
+*.icc binary
+*.pdf binary
+*.zip binary
+*.tgz binary
+*.gz binary
+*.png binary
+*.webp binary
+
+# Preserve the original upstream licence files embedded in the APK.
+app/src/main/assets/notices/LICENSE.LGPL -text -whitespace
+app/src/main/assets/notices/LibRaw-COPYRIGHT -text -whitespace
+app/src/main/assets/notices/CC-BY-NC-SA-4.0.txt -text -whitespace
+fixtures/constellations/*.fab -text -whitespace
+fixtures/constellations/*.ini -text -whitespace
+app/src/main/assets/notices/Siril-Debian-copyright -text -whitespace

@@ -1,0 +1,92 @@
+{
+  "gcc-15@15.3.0-8": [
+    {
+      "path": "pool/main/g/gcc-15/gcc-15_15.3.0-8.dsc",
+      "size": 47089,
+      "sha256": "044022f79921eb0d1124ca50f1881e220fb009bde3f5a73c9876d851ce751dc0"
+    },
+    {
+      "path": "pool/main/g/gcc-15/gcc-15_15.3.0.orig.tar.gz",
+      "size": 100352703,
+      "sha256": "183c7e2323a166ea7838159b75cd1ea6ec3901150c74b2451967b39bc759bf9b"
+    },
+    {
+      "path": "pool/main/g/gcc-15/gcc-15_15.3.0-8.debian.tar.xz",
+      "size": 1256552,
+      "sha256": "c4e0bdbfa18af620feb25d8543fedc3dad95f334a3e4646507539e9ac3804ac9"
+    }
+  ],
+  "glibc@2.43-9": [
+    {
+      "path": "pool/main/g/glibc/glibc_2.43-9.dsc",
+      "size": 8571,
+      "sha256": "64ee092e0c5907aba925ea4894350d7ac6b2fe5897087e5e5e87d7d89ab39b30"
+    },
+    {
+      "path": "pool/main/g/glibc/glibc_2.43.orig.tar.xz",
+      "size": 21553420,
+      "sha256": "b8f0d50a7d4255658efe1f608cacdc4be82bb3c009875626df5968cc64c58880"
+    },
+    {
+      "path": "pool/main/g/glibc/glibc_2.43-9.debian.tar.xz",
+      "size": 532656,
+      "sha256": "3a167331006a62436ec2729d42aa389d179a1211eca600461792d5eabdc4f5de"
+    }
+  ],
+  "linux@7.3.9-1": [
+    {
+      "path": "pool/main/l/linux/linux_7.3.9-1.dsc",
+      "size": 193654,
+      "sha256": "72de861f1489428807da40915c58b09022cb8e0d3c7ce2ecd3522218e6a1bece"
+    },
+    {
+      "path": "pool/main/l/linux/linux_7.3.9.orig.tar.xz",
+      "size": 166035740,
+      "sha256": "785599c743d3b6b5a98d8bb84bc662eac2374535061e2c1fd8b609e4913c9c5d"
+    },
+    {
+      "path": "pool/main/l/linux/linux_7.3.9-1.debian.tar.xz",
+      "size": 1576168,
+      "sha256": "ed233943174ae5ff7e2df8004777b25e4cdd03919de680647240881365096228"
+    }
+  ],
+  "ros-opencv-apps@2.0.2-10": [
+    {
+      "path": "pool/main/r/ros-opencv-apps/ros-opencv-apps_2.0.2-10.dsc",
+      "size": 2978,
+      "sha256": "7720b1d18c4f90b73649e78043621e33d9ab6c0c4cb640fb3091c3d024596957"
+    },
+    {
+      "path": "pool/main/r/ros-opencv-apps/ros-opencv-apps_2.0.2.orig.tar.gz",
+      "size": 84924,
+      "sha256": "f741455fbfc37153750be04e797606c24fb54b9a2560561a34c31e3dd1f6e82d"
+    },
+    {
+      "path": "pool/main/r/ros-opencv-apps/ros-opencv-apps_2.0.2-10.debian.tar.xz",
+      "size": 10304,
+      "sha256": "48c477e3ec015c6bf94cd5a4f9ae24c0a4826fbf543ce3e9863653fa4b7eb12e"
+    }
+  ],
+  "xorgproto@2025.1-1": [
+    {
+      "path": "pool/main/x/xorgproto/xorgproto_2025.1-1.dsc",
+      "size": 3336,
+      "sha256": "4cca414a1b9ba8d6e04c2ca8182b0157a0667de0387057e62dd847f57b7f1fd2"
+    },
+    {
+      "path": "pool/main/x/xorgproto/xorgproto_2025.1.orig.tar.gz",
+      "size": 1127613,
+      "sha256": "d6f89f65bafb8c9b735e0515882b8a1511e8e864dde5e9513e191629369f2256"
+    },
+    {
+      "path": "pool/main/x/xorgproto/xorgproto_2025.1.orig.tar.gz.asc",
+      "size": 195,
+      "sha256": "4eabb8638b2c8f185b61317413276cc60a005d1d422f25b663b11bea7fd48a79"
+    },
+    {
+      "path": "pool/main/x/xorgproto/xorgproto_2025.1-1.diff.gz",
+      "size": 25174,
+      "sha256": "02d5e529287954c172727ed83b79c2a8537c36ac520cd7f48fb0d4bd57a0186f"
+    }
+  ]
+}

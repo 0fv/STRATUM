@@ -1,0 +1,143 @@
+
+== 0.5 平板原图 ==
+
+5 drivers linked
+synced
+calibrated (Star(x=0.002562852919438285, y=3.039082167470042E-5, flux=0.0, hfr=0.0), Star(x=1.8158295281580194E-4, y=0.0030199880141771017, flux=0.0, hfr=0.0))
+idle guide ms n=4 median=935.0 p95=1513.0 max=1513.0
+start 8000x7500
+transport .fits blobMs=21162 streamWriteMs=796
+shot 1 bytes=120006720 rx=24286 ready=25101 ms 2000x1875 bin=4.0 stars=100 guide=true
+solve 409 ms RA=10.6842 DEC=41.2670
+overlap WCS 508 ms RA=10.6842 active=true
+transport .fits blobMs=62651 streamWriteMs=1973
+shot 2 bytes=120006720 rx=66892 ready=67941 ms 2000x1875 bin=4.0 stars=100 guide=true
+solve 83 ms RA=10.6836 DEC=41.2674
+guide ms n=35 median=2314.0 p95=8133.0 max=9911.0 tail=3547
+UI ms n=908 median=58.3 p95=300.5 max=3002.6 over100=297
+[WCS   α 10.68362°   δ 41.26743°, Blind solve   1/1    index-4109.fits, WCS   α 10.68416°   δ 41.26697°, Blind solve   1/1    index-4109.fits, WCS   α 10.68416°   δ 41.26697°]
+
+== 0.6 平板原图 ==
+
+5 drivers linked
+synced
+calibrated (Star(x=0.0022332467532467605, y=1.6136904017059805E-5, flux=0.0, hfr=0.0), Star(x=-1.518388429751667E-4, y=0.0030305914690013083, flux=0.0, hfr=0.0))
+idle guide ms n=4 median=1475.0 p95=1775.0 max=1775.0
+start 8000x7500
+transport .fits blobMs=18618 streamWriteMs=464 unpackMs=298 fastBytes=162231312 readStatsMs=305 starsMs=8
+shot 1 bytes=120006720 rx=21138 ready=21462 ms 2000x1875 bin=4.0 stars=100 guide=true
+solve 31 ms RA=10.6833 DEC=41.2669
+overlap WCS 48 ms RA=10.6833 active=true
+transport .fits blobMs=21919 streamWriteMs=752 unpackMs=329 fastBytes=162231312 readStatsMs=643 starsMs=9
+shot 2 bytes=120006720 rx=24476 ready=25137 ms 2000x1875 bin=4.0 stars=100 guide=true
+solve 10 ms RA=10.6829 DEC=41.2673
+guide ms n=31 median=1551.0 p95=2155.0 max=2260.0 tail=83
+UI ms n=390 median=19.5 p95=39.0 max=334.7 over100=4
+[WCS   α 10.68293°   δ 41.26732°, Blind solve   1/1    index-4109.fits, WCS   α 10.68334°   δ 41.26695°, Blind solve   1/1    index-4109.fits, WCS   α 10.68334°   δ 41.26695°]
+
+== 0.6 平板压缩 ==
+
+5 drivers linked
+synced
+calibrated (Star(x=0.0023408177992349693, y=-5.493268003465346E-5, flux=0.0, hfr=0.0), Star(x=2.034223297761173E-4, y=0.0029235099022332633, flux=0.0, hfr=0.0))
+idle guide ms n=4 median=1428.0 p95=1548.0 max=1548.0
+start 8000x7500
+transport .fits.fz blobMs=6687 streamWriteMs=268 unpackMs=117 fastBytes=44111472 readStatsMs=820 starsMs=8
+shot 1 bytes=32630400 rx=9395 ready=10405 ms 2000x1875 bin=4.0 stars=100 guide=true
+solve 446 ms RA=10.6836 DEC=41.2672
+overlap WCS 110 ms RA=10.6836 active=true
+transport .fits.fz blobMs=6166 streamWriteMs=166 unpackMs=94 fastBytes=44111472 readStatsMs=879 starsMs=8
+shot 2 bytes=32630400 rx=9149 ready=10193 ms 2000x1875 bin=4.0 stars=100 guide=true
+solve 17 ms RA=10.6833 DEC=41.2674
+guide ms n=14 median=1554.0 p95=2597.0 max=2597.0 tail=987
+UI ms n=187 median=18.0 p95=60.3 max=271.6 over100=4
+start 6248x4176
+transport .fits.fz blobMs=2281 streamWriteMs=44 unpackMs=42 fastBytes=19205819 readStatsMs=289 starsMs=3
+shot 1 bytes=14207040 rx=4733 ready=5178 ms 1562x1044 bin=4.0 stars=71 guide=true
+solve 94 ms RA=10.6827 DEC=41.2675
+overlap WCS 25 ms RA=10.6827 active=true
+transport .fits.fz blobMs=2545 streamWriteMs=67 unpackMs=45 fastBytes=19205819 readStatsMs=280 starsMs=3
+shot 2 bytes=14207040 rx=5196 ready=5635 ms 1562x1044 bin=4.0 stars=71 guide=true
+solve 20 ms RA=10.6829 DEC=41.2674
+guide ms n=10 median=1476.0 p95=1726.0 max=1726.0 tail=326
+UI ms n=194 median=20.0 p95=43.8 max=150.6 over100=2
+[WCS   α 10.68290°   δ 41.26742°, Blind solve   1/1    index-4109.fits, WCS   α 10.68272°   δ 41.26748°, Blind solve   1/1    index-4109.fits, WCS   α 10.68272°   δ 41.26748°]
+
+== 0.6 手机压缩 ==
+
+5 drivers linked
+synced
+calibrated (Star(x=0.002316721105527648, y=3.6688831254878094E-5, flux=0.0, hfr=0.0), Star(x=2.0498945609347175E-5, y=0.002967483335125223, flux=0.0, hfr=0.0))
+idle guide ms n=4 median=1488.0 p95=1588.0 max=1588.0
+start 8000x7500
+transport .fits.fz blobMs=4454 streamWriteMs=127 unpackMs=106 fastBytes=44107579 readStatsMs=801 starsMs=9
+shot 1 bytes=32627520 rx=7637 ready=8469 ms 2000x1875 bin=4.0 stars=100 guide=true
+solve 73 ms RA=10.6831 DEC=41.2672
+overlap WCS 40 ms RA=10.6831 active=true
+transport .fits.fz blobMs=6916 streamWriteMs=297 unpackMs=133 fastBytes=44107579 readStatsMs=1969 starsMs=10
+shot 2 bytes=32627520 rx=10296 ready=12435 ms 2000x1875 bin=4.0 stars=100 guide=true
+solve 7 ms RA=10.6832 DEC=41.2671
+guide ms n=13 median=1684.0 p95=3013.0 max=3013.0 tail=889
+UI ms n=205 median=23.8 p95=82.9 max=211.6 over100=6
+start 6248x4176
+transport .fits.fz blobMs=2655 streamWriteMs=51 unpackMs=36 fastBytes=19205819 readStatsMs=289 starsMs=4
+shot 1 bytes=14207040 rx=5098 ready=5545 ms 1562x1044 bin=4.0 stars=72 guide=true
+solve 173 ms RA=10.6833 DEC=41.2673
+overlap WCS 42 ms RA=10.6833 active=true
+transport .fits.fz blobMs=2682 streamWriteMs=155 unpackMs=45 fastBytes=19209712 readStatsMs=272 starsMs=4
+shot 2 bytes=14209920 rx=5223 ready=5654 ms 1562x1044 bin=4.0 stars=72 guide=true
+solve 23 ms RA=10.6833 DEC=41.2674
+guide ms n=9 median=1474.0 p95=1992.0 max=1992.0 tail=1066
+UI ms n=184 median=18.1 p95=57.3 max=356.3 over100=6
+[WCS   α 10.68333°   δ 41.26736°, Blind solve   1/1    index-4109.fits, WCS   α 10.68328°   δ 41.26735°, Blind solve   1/1    index-4109.fits, WCS   α 10.68328°   δ 41.26735°]
+
+== 初次压缩试验（映射优化前） ==
+
+5 drivers linked
+synced
+calibrated (Star(x=0.0028572176416699333, y=-1.8648546666946686E-4, flux=0.0, hfr=0.0), Star(x=2.551865336708659E-4, y=0.0030097967379291504, flux=0.0, hfr=0.0))
+idle guide ms n=4 median=1413.0 p95=2027.0 max=2027.0
+start 8000x7500
+transport .fits.fz blobMs=5080 streamWriteMs=211 unpackMs=92 fastBytes=44111472
+shot 1 bytes=32630400 rx=8129 ready=12778 ms 2000x1875 bin=4.0 stars=100 guide=true
+solve 259 ms RA=10.6833 DEC=41.2672
+overlap WCS 33 ms RA=10.6833 active=true
+transport .fits.fz blobMs=10273 streamWriteMs=467 unpackMs=368 fastBytes=44107579
+shot 2 bytes=32627520 rx=13913 ready=16400 ms 2000x1875 bin=4.0 stars=100 guide=true
+solve 39 ms RA=10.6831 DEC=41.2673
+guide ms n=16 median=1979.0 p95=4318.0 max=4318.0 tail=0
+UI ms n=307 median=30.6 p95=117.2 max=1053.3 over100=30
+start 6248x4176
+transport .fits.fz blobMs=4152 streamWriteMs=155 unpackMs=36 fastBytes=19205819
+shot 1 bytes=14207040 rx=6704 ready=7351 ms 1562x1044 bin=4.0 stars=71 guide=true
+solve 2422 ms RA=10.6829 DEC=41.2675
+overlap WCS 1133 ms RA=10.6829 active=true
+transport .fits.fz blobMs=4005 streamWriteMs=154 unpackMs=55 fastBytes=19205819
+shot 2 bytes=14207040 rx=6947 ready=7440 ms 1562x1044 bin=4.0 stars=71 guide=true
+solve 20 ms RA=10.6831 DEC=41.2676
+guide ms n=8 median=2268.0 p95=5043.0 max=5043.0 tail=1410
+UI ms n=306 median=24.1 p95=190.9 max=1443.3 over100=18
+[WCS   α 10.68311°   δ 41.26758°, Blind solve   1/1    index-4109.fits, WCS   α 10.68292°   δ 41.26748°, Blind solve   1/1    index-4109.fits, WCS   α 10.68292°   δ 41.26748°]
+
+BlindTest > independentSkyFields PASSED
+BlindTest > noHints PASSED
+CoreTest > nonzeroPole PASSED
+CoreTest > meridian PASSED
+CoreTest > nativeCatalog PASSED
+CoreTest > live PASSED
+CoreTest > proto PASSED
+CoreTest > stars PASSED
+CoreTest > refuseFlatFocus PASSED
+CoreTest > solution PASSED
+IndexTest > manifest PASSED
+IndexTest > resumeAndRestart PASSED
+IndexTest > rejectCorruptIndex PASSED
+PerformanceTest > stretchMatchesAndPreservesFrame PASSED
+PerformanceTest > statisticsMatchOriginal PASSED
+PolarTest > knobsAndTracking PASSED
+PolarTest > rejectHazards PASSED
+StarRegressionTest > centroidAndHfrRegression PASSED
+TransferTest > fragmentedBase64 PASSED
+TransferTest > directBase64 PASSED
+TransferTest > riceAndPlainMatch PASSED
+TransferTest > directRejectsCorruption PASSED

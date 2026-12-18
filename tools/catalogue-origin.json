@@ -1,0 +1,10 @@
+{
+  "kstars": {
+    "kstars_3.6.2-3.debian.tar.xz": "82bf21b03a0f7f84905f791547073bcdd5e1593c9de2f191837b351358a32bf6",
+    "kstars_3.6.2.orig.tar.xz": "0d7f9e2c8f1da450d85141f052b5b41dc11ed994f49a5d1209cacbbbf804d5de"
+  },
+  "siril": {
+    "siril_1.4.5+ds-1.debian.tar.xz": "7fb6059fa79ba683897c9cfe3379d501a0f7105af76609e4a45d8caf53165748",
+    "siril_1.4.5+ds.orig.tar.bz2": "55f0072f5f6bebc8522ce252b309e0ecb6d02b2ccacfcb99a2d836be8eebd0a9"
+  }
+}

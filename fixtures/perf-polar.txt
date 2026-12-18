@@ -1,0 +1,6 @@
+
+5 drivers linked
+synced
+Prop(device=Telescope Simulator, name=TELESCOPE_PIER_SIDE, kind=Switch, state=Ok, fields={PIER_WEST=On, PIER_EAST=Off}, writable=false, rule=AtMostOne, rev=386067368350)[4109]
+极轴达标  ≤ 2.00′, PA   ALT 0.51′   AZ 0.42′   Σ 0.65′, WCS   α 50.60885°   δ 41.31885°, 全天盲解   1/1    index-4109.fits, PA   ALT 0.51′   AZ 0.42′   Σ 0.65′, WCS   α 50.60885°   δ 41.31886°, 全天盲解   1/1    index-4109.fits, PA   ALT 0.51′   AZ 0.42′   Σ 0.65′, WCS   α 50.60885°   δ 41.31886°, 全天盲解   1/1    index-4109.fits, WCS   α 30.64507°   δ 41.28434°, 全天盲解   1/1    index-4109.fits, WCS   α 10.68948°   δ 41.26663°, 全天盲解   1/1    index-4109.fits
+PA PolarError(alt=0.5121220349026601, az=0.4198266403892603, total=0.6464496095011909) refresh=2

@@ -1,0 +1,55 @@
+STRATUM · Siril offline annotation data · 2026-12-18
+
+The eight CSV files are independent data works adapted for the Siril 1.4.5
+reader by STRATUM contributors. They replace the upstream CSV files in
+both the source archive and the application. The new compilations are
+available under CC BY-SA 4.0, without warranty.
+https://creativecommons.org/licenses/by-sa/4.0/
+See CC-BY-SA-4.0.txt. Attribution, notices, changes and the same licence
+must be retained when sharing adaptations. The licence covers our rights
+in these tables. It does not relicense Siril code or third-party inputs.
+
+Messier, NGC, IC
+Mattia Verga, OpenNGC, CC BY-SA 4.0
+https://github.com/mattiaverga/OpenNGC/tree/d839b002484f4de9b3c3ead060df2bf12bc1e072
+NGC.csv and addendum.csv. Converted positions to decimal degrees,
+normalised names and component suffixes, selected size, magnitude and
+aliases. The M102 convention here uses NGC 5866. See OpenNGC/README.md
+for NED, SIMBAD, HyperLEDA and other acknowledgments.
+
+Stars
+David Nash / Astronexus, HYG 4.1, CC BY-SA 4.0
+https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Selected named, Bayer, Flamsteed and variable stars. Converted right
+ascension, generated labels and aliases, retained proper motions.
+
+Constellation lines and names
+Stellarium team, Modern v24.4
+https://github.com/Stellarium/stellarium/tree/v24.4/skycultures/modern
+David Nash / Astronexus, AT-HYG 3.2
+https://github.com/astronexus/ATHYG-Database
+CC BY-SA 4.0. See Sky-layers.txt and AT-HYG-ACKNOWLEDGMENTS.txt.
+Converted chart segments and placed labels at spherical centres.
+
+Dark clouds and H II regions
+Cosmic Nexus Apps, Cosmic Explorer, CC BY-SA 4.0
+https://github.com/Cosmic-Nexus-Apps/Cosmic_Explorer/tree/44a212d3951b994abf9a018405f97825171d5106
+Selected LDN and Sh2 designations from catalog/nebulae.csv, normalised
+identifiers, converted equinoxes and corrected missing or conflicting
+positions. Cosmic Explorer credits HYG 4.1 and OpenNGC (CC BY-SA 4.0),
+Stellarium DSO 3.23 (GPL-2.0+) for designations and numerical values,
+and MWSC (Kharchenko et al. 2013, VizieR J/A+A/558/A53). Its original
+catalog/ATTRIBUTION.md is preserved with the source inputs.
+
+Reference checks and selected individual pointing corrections use NASA
+GSFC's High Energy Astrophysics Science Archive Research Center (HEASARC).
+B. T. Lynds, 1962, ApJS 7, 1, updated via CDS VII/7A.
+https://heasarc.gsfc.nasa.gov/W3Browse/nebula-catalog/ldn.html
+S. Sharpless, 1959, ApJS 4, 257, Catalog of H II Regions.
+https://heasarc.gsfc.nasa.gov/W3Browse/all/hiiregion.html
+https://heasarc.gsfc.nasa.gov/docs/heasarc/data_policy.html
+Reference archives are not redistributed. Approximate chart centres
+are for annotation. They are not astrometric standards.
+
+See fixtures/annotations, tools/annotation_data.py, tools/siril_tables.py
+and static-notices.zip/catalogues.tsv in the matching distribution.

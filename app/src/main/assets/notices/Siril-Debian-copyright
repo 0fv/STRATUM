@@ -1,0 +1,110 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: Siril
+Source: https://gitlab.com/free-astro/siril
+Files-Excluded: subprojects/wcslib
+                subprojects/yyjson
+Comment: Embedded copies of libraries already packaged in Debian
+ (wcslib-dev, libyyjson-dev) are removed to force the use of the system ones.
+
+Files: *
+Copyright: 2012 - 2026 Vincent Hourdin and the team of free-astro <debian-siril@free-astro.vinvin.tf>
+           2005 - 2011 François Meyer
+License: GPL-3+
+ This program is free software: you can redistribute it and/or modify
+ it under the terms of the GNU General Public License as published by
+ the Free Software Foundation, either version 3 of the License, or
+ (at your option) any later version.
+ .
+ This program is distributed in the hope that it will be useful,
+ but WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+ GNU General Public License for more details.
+ .
+ You should have received a copy of the GNU General Public License
+ along with this program.  If not, see <https://www.gnu.org/licenses/>.
+ .
+ On Debian systems, the complete text of the GNU General Public License,
+ version 3, can be found in `/usr/share/common-licenses/GPL-3'.
+
+Files: src/algos/Def_Wavelet.h src/algos/io_wave.c src/algos/pave.c src/algos/reconstr.c src/algos/transform.c
+Copyright: 1995 - 2011 European Southern Observatory, Jean-Luc Starck
+License: GPL-2+
+ ESO-MIDAS is a copyright protected software product of the European Southern
+ Observatory, and provides general tools for image processing and data
+ reduction. 
+ .
+ ESO-MIDAS is available under the GNU General Public License. This means that
+ the ESO-MIDAS system is available, free of charge and can freely redistributed
+ on certain conditions.
+ .
+ Copyright (C) 1995-2011 European Organisation for Astronomical Research in the
+ Southern Hemisphere (ESO)
+ .
+ This program is free software; you can redistribute it and/or 
+ modify it under the terms of the GNU General Public License as 
+ published by the Free Software Foundation; either version 2 of 
+ the License, or (at your option) any later version.
+ .
+ This program is distributed in the hope that it will be useful,
+ but WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+ GNU General Public License for more details.
+ .
+ You should have received a copy of the GNU General Public License
+ along with this program.  If not, see <https://www.gnu.org/licenses/>.
+ .
+ Corresponding concerning ESO-MIDAS should be addressed as follows:
+ Internet e-mail: midas@eso.org
+ Postal address: European Southern Observatory
+                 Data Management Division 
+                 Karl-Schwarzschild-Strasse 2
+                 D 85748 Garching bei Muenchen 
+                 GERMANY
+
+Files: subprojects/kplot/*
+Copyright: 2014 - 2016, Kristaps Dzonsons <kristaps@bsd.lv>
+License: ISC
+ Permission to use, copy, modify, and/or distribute this software for any
+ purpose with or without fee is hereby granted, provided that the above
+ copyright notice and this permission notice appear in all copies.
+ .
+ THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES WITH
+ REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY AND
+ FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY SPECIAL, DIRECT,
+ INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM
+ LOSS OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR
+ OTHER TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR
+ PERFORMANCE OF THIS SOFTWARE.
+
+Files: platform-specific/linux/org.siril.Siril.appdata.xml
+Copyright: 2012 - 2025 Vincent Hourdin and the team of free-astro <debian-siril@free-astro.vinvin.tf>
+License: CC0-1.0
+ The person who associated a work with this deed has dedicated the work to the 
+ public domain by waiving all of his or her rights to the work worldwide under 
+ copyright law, including all related and neighboring rights, to the extent allowed 
+ by law. You can copy, modify, distribute and perform the work, even for commercial 
+ purposes, all without asking permission. See Other Information below.
+
+Files: src/filters/deconvolution/*
+Copyright: Jérémy Anger
+License: MIT
+ Permission is hereby granted, free of charge, to any person obtaining a copy
+ of this software and associated documentation files (the "Software"), to deal
+ in the Software without restriction, including without limitation the rights
+ to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ copies of the Software, and to permit persons to whom the Software is
+ furnished to do so, subject to the following conditions:
+ .
+ The above copyright notice and this permission notice shall be included in all
+ copies or substantial portions of the Software.
+ .
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+ SOFTWARE.
+
+
+

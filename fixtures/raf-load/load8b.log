@@ -1,0 +1,36 @@
+
+calibrated (Star(x=0.01, y=0.0, flux=0.0, hfr=0.0), Star(x=0.0, y=0.01, flux=0.0, hfr=0.0))
+idle guide ms n=6 median=780 p95=796 max=796
+2783 WCS ms n=43 median=271 p95=313 max=393 duringQuick=5
+2783 gapsOver2s=0
+2783 guide ms n=14 median=919 p95=1023 max=1023 intervals=[782, 917, 1018, 918, 926, 918, 921, 919, 981, 1023, 998, 881, 751, 761] pulses=14
+2783 UI ms n=3 median=53 p95=83 max=83 over100=0
+2783 quickDrawMs=1082 rawDrawMs=11348 totalMs=11448 .raf blobMs=9816 streamWriteMs=174 unpackMs=28 fastBytes=36418624 readStatsMs=1454 starsMs=3
+2783 SHA256 + X-Trans color OK
+2784 WCS ms n=80 median=273 p95=331 max=642 duringQuick=5
+2784 gapsOver2s=0
+2784 guide ms n=25 median=935 p95=1030 max=1147 intervals=[752, 1030, 956, 914, 935, 925, 962, 991, 1023, 955, 917, 940, 917, 921, 988, 1006, 921, 913, 1147, 927, 964, 925, 915, 980, 775] pulses=25
+2784 UI ms n=27 median=17 p95=36 max=54 over100=0
+2784 quickDrawMs=1087 rawDrawMs=22569 totalMs=22895 .raf blobMs=21394 streamWriteMs=296 unpackMs=84 fastBytes=74783148 readStatsMs=1116 starsMs=2
+2784 SHA256 + X-Trans color OK
+java.net.SocketException: Socket closed
+	at java.net.SocketInputStream.read(SocketInputStream.java:188)
+	at java.net.SocketInputStream.read(SocketInputStream.java:143)
+	at sun.nio.cs.StreamDecoder.readBytes(StreamDecoder.java:291)
+	at sun.nio.cs.StreamDecoder.implRead(StreamDecoder.java:355)
+	at sun.nio.cs.StreamDecoder.read(StreamDecoder.java:181)
+	at java.io.InputStreamReader.read(InputStreamReader.java:177)
+	at java.io.BufferedReader.fill(BufferedReader.java:172)
+	at java.io.BufferedReader.readLine(BufferedReader.java:337)
+	at java.io.BufferedReader.readLine(BufferedReader.java:403)
+	at sky.stratum.GuideReplay.route(ConcurrentRaf.kt:55)
+	at sky.stratum.RafReplayKt$rafReplay$2$fixture$1$1$router$1$1.invokeSuspend(RafReplay.kt:31)
+	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:33)
+	at kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:108)
+	at kotlinx.coroutines.internal.LimitedDispatcher$Worker.run(LimitedDispatcher.kt:115)
+	at kotlinx.coroutines.scheduling.TaskImpl.run(Tasks.kt:103)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler.runSafely(CoroutineScheduler.kt:584)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.executeTask(CoroutineScheduler.kt:793)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.runWorker(CoroutineScheduler.kt:697)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.run(CoroutineScheduler.kt:684)
+

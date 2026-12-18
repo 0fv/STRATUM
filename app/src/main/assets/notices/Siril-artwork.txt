@@ -1,0 +1,65 @@
+STRATUM · Siril 1.4.5 · 2026-12-18
+图形和色彩配置 / Artwork and colour profiles
+
+本版用独立的 12 份 ICC 文件替代引擎内的字节数组。文件保留原始内容及版权标签。
+11 份来自 Elle Stone，另 1 份由 International Color Consortium 单独授权。
+随附各项数据适用各自的许可。原始配置可直接从 APK 或工程的 assets/siril/icc/
+目录取得，文件名及 SHA-256 见同一许可页面中的 Siril-profiles.sha256。
+
+Eleven profiles by Elle Stone
+Copyright 2016, Elle Stone (http://ninedegreesbelow.com/)
+Elle Stone's Well-Behaved ICC Profiles
+https://github.com/ellelstone/elles_icc_profiles
+Creative Commons Attribution-ShareAlike 3.0 Unported
+https://creativecommons.org/licenses/by-sa/3.0/legalcode
+Offline text in assets/siril/notices.zip under
+base-files/usr/share/common-licenses/CC-BY-SA-3.0
+
+Gray_elle_V2_rec709.icc, Gray_elle_V2_srgbtrc.icc,
+Gray_elle_V4_g10.icc, Gray_elle_V4_rec709.icc, Gray_elle_V4_srgbtrc.icc,
+Rec2020_elle_V2_rec709.icc, Rec2020_elle_V4_g10.icc, Rec2020_elle_V4_rec709.icc,
+sRGB_elle_V2_srgbtrc.icc, sRGB_elle_V4_g10.icc, sRGB_elle_V4_srgbtrc.icc.
+
+STRATUM extracted these profiles unchanged from Siril 1.4.5,
+src/core/icc_default_profiles.h. File names follow Siril's array names.
+Keep credit and the licence with copies. Share adaptations under the
+applicable ShareAlike terms.
+
+sRGB_v4_ICC_preference.icc
+Copyright 2007 International Color Consortium
+https://registry.color.org/rgb-registry/srgbprofiles
+https://registry.color.org/rgb-registry/profiles/sRGB_v4_ICC_preference.icc
+
+STRATUM acknowledges that this file is provided as is, without any
+express or implied warranty. The ICC gives no assurance of suitability.
+The ICC permits use, copying and distribution at no charge for any
+purpose subject to that acknowledgment and the following conditions.
+Preserve the file unchanged, including its copyright tag. Obtain specific
+prior written permission before using the ICC name in advertising or
+publicity related to software distribution. The linked ICC terms govern
+this independent, unmodified file.
+
+此文件按原样提供，无明示或默示担保。使用、复制或再分发须承认上述无担保
+条件，保持文件与版权标签原样。未经事先专门书面许可，不得借 ICC 名义宣传
+软件分发。该配置适用上列 ICC 条款。
+
+CIE1931.svg
+Myndex, CIE1931xy gamut comparison of sRGB P3 Rec2020
+https://commons.wikimedia.org/w/index.php?curid=116654642
+Creative Commons Attribution-ShareAlike 4.0 International
+https://creativecommons.org/licenses/by-sa/4.0/
+Offline text in assets/notices/CC-BY-SA-4.0.txt.
+Siril supplies its version as pixmaps/CIE1931.svg for gamut display.
+STRATUM retains the Siril artwork and its credit in icc_gamut_dialog.ui.
+GLib strips XML whitespace and compresses the resource at build time.
+The artwork retains CC BY-SA 4.0, including for STRATUM's distribution.
+
+check_menu.svg
+STRATUM contributors, 2026-12-18. Original image validation icon,
+GPL-3.0-or-later. Offline text in assets/notices/COPYING.
+This replaces the upstream icon at the same GTK resource path.
+
+Siril source artwork
+pixmaps/icons/org.siril.Siril.Source.svg retains the GNOME Design Team
+credit for the Adwaita Icon Template under CC BY-SA 4.0. STRATUM
+redistributes this source file unchanged in the Siril archive.

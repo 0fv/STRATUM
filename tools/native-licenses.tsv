@@ -1,0 +1,103 @@
+at-spi2-core@2.62.2-1	LGPL-2.0+ / LGPL-2.1
+brotli@1.2.1-1	MIT
+bzip2@1.0.8-7	bzip2
+cairo@1.18.6-1	LGPL-2.1 OR MPL-1.1
+cfitsio@4.7.0-2	HEASARC/CFITSIO permissive (Debian: NOSA)
+curl@8.24.0-1	curl
+cyrus-sasl2@2.1.28+dfsg1-13	BSD attribution (CMU)
+dbus@1.16.6-2	GPL-2.0+ OR AFL-2.1; Expat / Tcl
+e2fsprogs@1.47.4-1	lib/et: Expat / BSD variants (UC Berkeley)
+exiv2@0.28.9+dfsg-1	GPL-2.0+
+expat@2.11.0-2	MIT
+fftw3@3.3.11-1	GPL-2.0+
+fontconfig@2.17.1-5	fontconfig permissive
+freetype@2.15.0+dfsg-1	FTL
+fribidi@1.0.16-5	LGPL-2.1+
+gcc-17@17-20261212-2	GPL-3.0+ with GCC Runtime Library Exception 3.1
+gdk-pixbuf@2.44.8+dfsg-1	LGPL-2.0+ / LGPL-2.1+
+glib2.0@2.90.2-1	LGPL-2.1+
+glycin@2.2.6+ds-3	LGPL-2.1+ OR MPL-2.0; Expat
+gmp@2:6.3.0+dfsg-6	GPL-2.0+ OR LGPL-3.0+
+gnutls28@3.8.14-2	LGPL-2.1+
+graphite2@1.3.15-3	LGPL-2.1+ OR MPL-1.1 OR GPL-2.0+
+gsl@2.9+dfsg-4	GPL-3.0+
+gtk+3.0@3.24.52-3	LGPL-2.0+ / LGPL-2.1+ / Expat
+gtksourceview4@4.8.4-9	LGPL-2.1+
+harfbuzz@14.4.0+ds-1	MIT / Expat
+highway@1.3.0-5.2	Apache-2.0
+jbigkit@2.1-6.1	GPL-2.0+
+jpeg-xl@0.13.0-1	BSD-3-Clause / Zlib
+keyutils@1.6.3-6	library: LGPL-2.0+
+krb5@1.22.3-1	MIT Kerberos / BSD variants
+lapack@3.12.1-10	BSD-3-Clause
+lcms2@2.19.1-1	MIT
+lerc@4.3.1+ds-1	Apache-2.0
+libbsd@0.12.2-3	BSD variants
+libcloudproviders@0.4.2-1	LGPL-3.0+
+libdatrie@0.2.14-2	LGPL-2.1+
+libdeflate@1.25-1.1	MIT
+libepoxy@1.5.10-2	MIT
+libffi@3.8.3-2	MIT
+libgit2@1.9.7+ds-1	GPL-2.0-only with libgit2 linking exception and origin admission
+libglvnd@1.7.0-3	MIT / BSD / Apache-2.0
+libheif@1.23.7-2	LGPL-3.0+
+libidn2@2.3.8-5	library: LGPL-3.0+ OR GPL-2.0+
+libinih@63-1	BSD-3-Clause
+libjpeg-turbo@1:3.1.3-4	IJG / BSD / Zlib
+libmd@1.3.0-1	BSD variants
+libogg@1.3.6-2	BSD-3-Clause
+libopenmpt@0.8.10-1	BSD-3-Clause
+libpng1.6@1.6.59-1	libpng
+libpsl@0.23.3-1	MIT / gnulib
+libraw@0.22.3-2	LGPL-2.1 OR CDDL-1.0
+libseccomp@2.6.2-2	LGPL-2.1
+libselinux@3.12-1	public domain / file-specific exceptions
+libssh2@1.11.1-6	BSD-3-Clause / ISC
+libtasn1-6@4.21.0-2	LGPL-2.1+
+libthai@0.1.30-3	LGPL-2.1+
+libunistring@1.4.2-1	library: LGPL-3.0+ / LGPL-2.1+
+libvorbis@1.3.7-3	BSD-3-Clause
+libwebp@1.6.0-0.1	BSD-3-Clause / Apache-2.0
+libx11@2:1.8.14-1	X11 / MIT variants
+libxau@1:1.0.11-1	X11 / MIT
+libxcb@1.17.0-2	MIT / X11
+libxcomposite@1:0.4.6-1	X11 / MIT
+libxcursor@1:1.2.3-1	X11 / MIT
+libxdamage@1:1.1.7-1	Xorg
+libxdmcp@1:1.1.5-2	MIT-Open-Group
+libxext@2:1.3.4-1	X11 / MIT variants
+libxfixes@1:6.0.0-2	X11 / MIT
+libxi@2:1.8.4-1	X11 / MIT
+libxinerama@2:1.1.4-3	X11 / MIT
+libxisf@0.2.15-1	GPL-3.0+
+libxkbcommon@1.13.1-1	MIT / X11
+libxml2@2.15.4+dfsg-1	MIT / ISC
+libxrandr@2:1.5.4-1	X11 / MIT
+libxrender@1:0.9.13-1	X11 / MIT
+libxres@2:1.2.1-2	MIT / HPND
+libzstd@1.6.0+dfsg-1	BSD-3-Clause OR GPL-2.0
+llhttp@9.4.4+~cs12.11.9-2	MIT
+lz4@1.11.1-2	library: BSD-2-Clause
+mpg123@1.34.1-1	LGPL-2.1
+nettle@3.10.2-1	LGPL-3.0+ OR GPL-2.0+
+nghttp2@1.71.0-1	MIT
+nghttp3@1.17.0-1	MIT
+ngtcp2@1.24.0-1	MIT
+onetbb@2023.1.0-3	Apache-2.0 / BSD
+opencv@4.10.0+dfsg-9	Apache-2.0 / BSD-3-Clause
+openldap@2.6.14+dfsg-2	OpenLDAP-2.8
+openssl@3.6.5-2	Apache-2.0
+p11-kit@0.26.6-2	BSD-3-Clause
+pango1.0@1.58.3-1	LGPL-2.0+ / LGPL-2.1+ / Expat
+pcre2@10.49-1	BSD-3-Clause Cambridge with binary library exception
+pixman@0.46.4-1	MIT
+pugixml@1.16-1	MIT
+systemd@263~rc3-1	LGPL-2.1+ / LGPL-2.0+
+tiff@4.7.2-1	libtiff (HylaFAX)
+util-linux@2.42.4-1	libmount, libblkid: LGPL-2.1+ / file-specific exceptions
+wayland@1.26.0-1	MIT
+wcslib@8.10+ds-1	LGPL-3.0+
+xxhash@0.8.3-2	library: BSD-2-Clause
+xz-utils@5.8.5-2	liblzma: 0BSD / public domain
+yyjson@0.12.0+ds-2	MIT
+zlib@1:1.3.dfsg+really1.3.2-4	Zlib

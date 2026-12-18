@@ -1,0 +1,10 @@
+dependencyResolutionManagement {
+    repositories {
+        maven { url 'https://maven.aliyun.com/repository/google'; content { includeGroupByRegex 'com[.]android.*'; includeGroupByRegex 'androidx.*'; includeGroup 'com.google.testing.platform' } }
+        maven { url 'https://maven.aliyun.com/repository/central' }
+        google()
+        mavenCentral()
+    }
+}
+rootProject.name='STRATUM'
+include ':app'

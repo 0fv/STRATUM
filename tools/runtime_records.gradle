@@ -1,0 +1,13 @@
+allprojects {
+    afterEvaluate { p ->
+        if (p.path == ':app') {
+            p.tasks.register('runtimeRecords') {
+                doLast {
+                    p.configurations.releaseRuntimeClasspath.resolvedConfiguration.resolvedArtifacts.each { a ->
+                        println("artifact\t" + a.moduleVersion.id + "\t" + a.file)
+                    }
+                }
+            }
+        }
+    }
+}

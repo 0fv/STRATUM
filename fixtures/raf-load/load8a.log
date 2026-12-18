@@ -1,0 +1,17 @@
+
+calibrated (Star(x=0.01, y=0.0, flux=0.0, hfr=0.0), Star(x=0.0, y=0.01, flux=0.0, hfr=0.0))
+idle guide ms n=6 median=868 p95=895 max=895
+2783 WCS ms n=152 median=91 p95=425 max=898 duringQuick=16
+2783 guide ms n=19 median=1043 p95=3162 max=3162 intervals=[866, 826, 1035, 1339, 1563, 1115, 1242, 1009, 1689, 1383, 1445, 3162, 1013, 1043, 891, 1477, 944, 894, 830] pulses=19
+2783 UI ms n=8 median=81 p95=204 max=204 over100=3
+java.lang.IllegalStateException: Check failed.
+	at sky.stratum.LoadProbe$shot$2.invokeSuspend(ConcurrentRaf.kt:173)
+	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:33)
+	at kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:108)
+	at kotlinx.coroutines.internal.LimitedDispatcher$Worker.run(LimitedDispatcher.kt:115)
+	at kotlinx.coroutines.scheduling.TaskImpl.run(Tasks.kt:103)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler.runSafely(CoroutineScheduler.kt:584)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.executeTask(CoroutineScheduler.kt:793)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.runWorker(CoroutineScheduler.kt:697)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.run(CoroutineScheduler.kt:684)
+

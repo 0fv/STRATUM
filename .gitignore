@@ -1,0 +1,50 @@
+# Local desktop sources, independent of the Android project
+/kstars/
+/siril-1.4.5/
+
+# Android, native and IDE build output
+.gradle/
+.kotlin/
+.idea/
+local.properties
+build/
+native/host/
+.cxx/
+.externalNativeBuild/
+captures/
+*.apk
+*.aab
+*.apks
+*.apk.idsig
+*.iml
+
+# Local signing credentials and environment
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+keystore.properties
+key.properties
+signing.properties
+.env
+.env.*
+!.env.example
+
+# Developer tools and local exports
+.code-review-graph/
+__pycache__/
+*.py[cod]
+.DS_Store
+._*
+/STRATUM-*-source.zip
+/noirlab2430b.jpg
+/panorama
+
+# Local release artifacts and signing secrets
+/dist/
+*.password
+*.pass
+*.p8
+*.jks.bak

@@ -1,0 +1,46 @@
+set(AN ${CMAKE_BINARY_DIR}/astrometry.net-0.97)
+if(NOT EXISTS ${AN}/solver/solver.c)
+ file(ARCHIVE_EXTRACT INPUT ${CMAKE_CURRENT_SOURCE_DIR}/astrometry.tgz DESTINATION ${CMAKE_BINARY_DIR})
+endif()
+configure_file(gsl-config.h ${AN}/gsl-an/config.h COPYONLY)
+file(WRITE ${AN}/include/astrometry/os-features-config.h "#pragma once\n#define HAVE_NETPBM 0\n")
+file(GLOB core ${AN}/libkd/kdint_*.c ${AN}/qfits-an/*.c)
+foreach(item kdtree kdtree_dim kdtree_mem kdtree_fits_io dualtree dualtree_rangesearch dualtree_nearestneighbour)
+ list(APPEND core ${AN}/libkd/${item}.c)
+endforeach()
+# The upstream wall-clock gate only polls at whole-second boundaries. The
+# app's callback owns both cancellation and the monotonic deadline. Poll
+# once per new star, leaving the upstream archive and build tree intact.
+set(solver_src "${AN}/solver/solver.c")
+set_property(DIRECTORY APPEND PROPERTY CMAKE_CONFIGURE_DEPENDS "${solver_src}")
+file(READ "${solver_src}" solver_code)
+string(FIND "${solver_code}" "            if (solver->timer_callback) {" poll_begin)
+string(FIND "${solver_code}" "            solver->last_examined_object = newpoint;" poll_end)
+if(poll_begin LESS 0 OR poll_end LESS_EQUAL poll_begin)
+ message(FATAL_ERROR "Check astrometry.net solver timer integration")
+endif()
+string(SUBSTRING "${solver_code}" 0 ${poll_begin} before_poll)
+string(SUBSTRING "${solver_code}" ${poll_end} -1 after_poll)
+string(REPLACE "time_t next_timer_callback_time = time(NULL) + 1;" "" before_poll "${before_poll}")
+file(CONFIGURE OUTPUT "${CMAKE_BINARY_DIR}/solver_poll.c" CONTENT
+"@before_poll@
+            if (solver->timer_callback && !solver->timer_callback(solver->userdata)) break;
+@after_poll@" @ONLY)
+list(APPEND core "${CMAKE_BINARY_DIR}/solver_poll.c")
+foreach(item quad-utils solvedfile verify tweak2 tweak)
+ list(APPEND core ${AN}/solver/${item}.c)
+endforeach()
+foreach(item starutil mathutil bl-sort bl bt healpix-utils healpix permutedsort ioutils fileutils an-endian errors an-opts tic log datalog sparsematrix coadd convolve-image resample intmap histogram histogram2d sip-utils fit-wcs sip anwcs wcs-resample gslutils wcs-pv2sip matchobj index codekd starkd starxy quadfile fitsioutils sip_qfits fitstable fitsbin fitsfile)
+ list(APPEND core ${AN}/util/${item}.c)
+endforeach()
+foreach(item
+blas/blas block/block block/init cblas/caxpy cblas/ccopy cblas/cdotc_sub cblas/cdotu_sub cblas/cgemm cblas/cgemv cblas/cgerc cblas/cgeru cblas/chemm cblas/chemv cblas/cher cblas/cher2 cblas/cher2k cblas/cherk cblas/cscal cblas/csscal cblas/cswap cblas/csymm cblas/csyr2k cblas/csyrk cblas/ctrmm cblas/ctrmv cblas/ctrsm cblas/ctrsv cblas/dasum cblas/daxpy cblas/dcopy cblas/ddot cblas/dgemm cblas/dgemv cblas/dger cblas/dnrm2 cblas/drot cblas/drotg cblas/drotm cblas/drotmg cblas/dscal cblas/dsdot cblas/dswap cblas/dsymm cblas/dsymv cblas/dsyr cblas/dsyr2 cblas/dsyr2k cblas/dsyrk cblas/dtrmm cblas/dtrmv cblas/dtrsm cblas/dtrsv cblas/dzasum cblas/dznrm2 cblas/icamax cblas/idamax cblas/isamax cblas/izamax cblas/sasum cblas/saxpy cblas/scasum cblas/scnrm2 cblas/scopy cblas/sdot cblas/sdsdot cblas/sgemm cblas/sgemv cblas/sger cblas/snrm2 cblas/srot cblas/srotg cblas/srotm cblas/srotmg cblas/sscal cblas/sswap cblas/ssymm cblas/ssymv cblas/ssyr cblas/ssyr2 cblas/ssyr2k cblas/ssyrk cblas/strmm cblas/strmv cblas/strsm cblas/strsv cblas/xerbla cblas/zaxpy cblas/zcopy cblas/zdotc_sub cblas/zdotu_sub cblas/zdscal cblas/zgemm cblas/zgemv cblas/zgerc cblas/zgeru cblas/zhemm cblas/zhemv cblas/zher cblas/zher2 cblas/zher2k cblas/zherk cblas/zscal cblas/zswap cblas/zsymm cblas/zsyr2k cblas/zsyrk cblas/ztrmm cblas/ztrmv cblas/ztrsm cblas/ztrsv err/error err/stream err/strerror linalg/bidiag linalg/cholesky linalg/householder linalg/lu linalg/qr linalg/svd matrix/copy matrix/init matrix/matrix matrix/rowcol matrix/submatrix matrix/swap matrix/view multiroots/broyden multiroots/convergence multiroots/dnewton multiroots/fdfsolver multiroots/fdjac multiroots/fsolver multiroots/gnewton multiroots/hybrid multiroots/hybridj multiroots/newton permutation/init permutation/permutation permutation/permute sys/coerce sys/fdiv sys/infnan sys/ldfrexp vector/copy vector/init vector/oper vector/prop vector/subvector vector/swap vector/vector
+)
+ list(APPEND core ${AN}/gsl-an/${item}.c)
+endforeach()
+add_library(blindcore STATIC ${core})
+target_include_directories(blindcore PUBLIC ${AN}/include ${AN}/include/astrometry ${AN}/gsl-an PRIVATE ${AN}/util ${AN}/solver)
+target_compile_options(blindcore PRIVATE -Wno-deprecated-declarations -Wno-unused-result -fvisibility=hidden)
+target_compile_definitions(blindcore PRIVATE _GNU_SOURCE)
+target_sources(stratum PRIVATE blind.c)
+target_link_libraries(stratum blindcore)

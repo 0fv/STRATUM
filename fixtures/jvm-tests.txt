@@ -1,0 +1,8 @@
+  <testcase name="nonzeroPole" classname="sky.stratum.CoreTest" time="0.011"/>
+  <testcase name="meridian" classname="sky.stratum.CoreTest" time="0.001"/>
+  <testcase name="nativeCatalog" classname="sky.stratum.CoreTest" time="0.07"/>
+  <testcase name="live" classname="sky.stratum.CoreTest" time="1.194"/>
+  <testcase name="proto" classname="sky.stratum.CoreTest" time="0.005"/>
+  <testcase name="stars" classname="sky.stratum.CoreTest" time="0.017"/>
+  <testcase name="refuseFlatFocus" classname="sky.stratum.CoreTest" time="0.0"/>
+  <testcase name="solution" classname="sky.stratum.CoreTest" time="0.0"/>

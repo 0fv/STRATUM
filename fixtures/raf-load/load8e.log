@@ -1,0 +1,15 @@
+
+calibrated (Star(x=0.01, y=0.0, flux=0.0, hfr=0.0), Star(x=0.0, y=0.01, flux=0.0, hfr=0.0))
+idle guide ms n=6 median=765 p95=790 max=790
+2783 WCS ms n=41 median=273 p95=284 max=320 duringQuick=5
+2783 gapsOver2s=0
+2783 guide ms n=14 median=913 p95=1004 max=1004 intervals=[813, 913, 1004, 915, 916, 917, 907, 915, 975, 912, 911, 738, 746, 744] pulses=14
+2783 UI ms n=2 median=50 p95=50 max=50 over100=0
+2783 quickDrawMs=1021 rawDrawMs=10671 totalMs=11021 .raf blobMs=9203 streamWriteMs=97 unpackMs=26 fastBytes=36418624 readStatsMs=1390 starsMs=2
+2783 SHA256 + X-Trans color OK
+2784 WCS ms n=75 median=275 p95=317 max=381 duringQuick=5
+2784 gapsOver2s=0
+2784 guide ms n=24 median=918 p95=988 max=1120 intervals=[803, 1120, 922, 934, 953, 914, 918, 978, 963, 911, 914, 917, 912, 912, 985, 917, 912, 918, 918, 929, 988, 910, 755, 768] pulses=24
+2784 UI ms n=31 median=20 p95=55 max=188 over100=1
+2784 quickDrawMs=1316 rawDrawMs=20440 totalMs=21125 .raf blobMs=19552 streamWriteMs=308 unpackMs=53 fastBytes=74783148 readStatsMs=838 starsMs=3
+2784 SHA256 + X-Trans color OK

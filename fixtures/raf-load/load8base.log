@@ -1,0 +1,43 @@
+
+calibrated (Star(x=0.01, y=0.0, flux=0.0, hfr=0.0), Star(x=0.0, y=0.01, flux=0.0, hfr=0.0))
+idle guide ms n=6 median=859 p95=968 max=968
+2783 WCS ms n=203 median=68 p95=127 max=365 duringQuick=18
+2783 gapsOver2s=0
+2783 guide ms n=17 median=1012 p95=1439 max=1439 intervals=[841, 821, 1013, 1001, 1012, 1225, 1170, 1036, 1002, 1307, 1025, 1439, 1077, 954, 878, 885, 986] pulses=17
+2783 UI ms n=10 median=32 p95=79 max=79 over100=0
+2783 quickDrawMs=1046 rawDrawMs=15217 totalMs=16000 .raf blobMs=12151 streamWriteMs=740 unpackMs=27 fastBytes=36418624 readStatsMs=2916 starsMs=4
+2783 SHA256 + X-Trans color OK
+2784 WCS ms n=322 median=61 p95=98 max=554 duringQuick=16
+2784 gapsOver2s=0
+2784 guide ms n=23 median=1005 p95=1076 max=1386 intervals=[853, 1038, 1023, 999, 1027, 995, 1028, 1074, 1012, 998, 1002, 1008, 1033, 999, 1000, 1000, 1005, 998, 1001, 1386, 1076, 1044, 837] pulses=23
+2784 UI ms n=40 median=17 p95=30 max=65 over100=0
+2784 quickDrawMs=1144 rawDrawMs=20980 totalMs=22201 .raf blobMs=20287 streamWriteMs=177 unpackMs=53 fastBytes=74783148 readStatsMs=635 starsMs=3
+2784 SHA256 + X-Trans color OK
+java.net.SocketException: Broken pipe
+	at java.net.SocketOutputStream.socketWrite0(Native Method)
+	at java.net.SocketOutputStream.socketWrite(SocketOutputStream.java:116)
+	at java.net.SocketOutputStream.write(SocketOutputStream.java:156)
+	at sky.stratum.SharedWire.write(ConcurrentRaf.kt:25)
+	at sky.stratum.SharedWire$write$1.invokeSuspend(Unknown Source:15)
+	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:33)
+	at kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:108)
+	at kotlinx.coroutines.internal.LimitedDispatcher$Worker.run(LimitedDispatcher.kt:115)
+	at kotlinx.coroutines.scheduling.TaskImpl.run(Tasks.kt:103)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler.runSafely(CoroutineScheduler.kt:584)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.executeTask(CoroutineScheduler.kt:793)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.runWorker(CoroutineScheduler.kt:697)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.run(CoroutineScheduler.kt:684)
+	Suppressed: java.net.SocketException: Socket closed
+		at java.net.SocketInputStream.read(SocketInputStream.java:188)
+		at java.net.SocketInputStream.read(SocketInputStream.java:143)
+		at sun.nio.cs.StreamDecoder.readBytes(StreamDecoder.java:291)
+		at sun.nio.cs.StreamDecoder.implRead(StreamDecoder.java:355)
+		at sun.nio.cs.StreamDecoder.read(StreamDecoder.java:181)
+		at java.io.InputStreamReader.read(InputStreamReader.java:177)
+		at java.io.BufferedReader.fill(BufferedReader.java:172)
+		at java.io.BufferedReader.readLine(BufferedReader.java:337)
+		at java.io.BufferedReader.readLine(BufferedReader.java:403)
+		at sky.stratum.GuideReplay.route(ConcurrentRaf.kt:51)
+		at sky.stratum.RafReplayKt$rafReplay$2$fixture$1$1$router$1$1.invokeSuspend(RafReplay.kt:31)
+		... 8 more
+

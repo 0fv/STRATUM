@@ -1,0 +1,17 @@
+KStars d7eeb80865481a82e0a88859323a5d5d2d324025, kstars/data/README.sources, lines 1–15 (name encoding corrected).
+
+This file lists the various sources from which data in KStars has been
+obtained.
+
+Sky Cultures:
+=============
+
+Data for non-western sky cultures was obtained from Stellarium
+(http://www.stellarium.org) and incorporated into KStars by Jérôme
+Sonrier. Stellarium is licensed under the GNU General Public License
+v2 (or above), and is thus compatible with KStars. The following are
+the original sources for the sky culture data:
+
+Chinese sky culture was contributed by Karrie Berglund of Digitalis
+Education Solutions, Inc. based on Hong Kong Space Museum star maps
+(http://www.lcsd.gov.hk/CE/Museum/Space/StarShine/HKSkyMap/e_starshine_hkskymap.htm).

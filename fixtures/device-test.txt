@@ -1,0 +1,9 @@
+
+5 drivers linked
+synced
+two targets, GoTo, centering, filters, exposures OK
+AF OK [(30400, 2.1), (32600, 2.0), (34800, 1.5), (37000, 1.5), (39200, 1.5), (41400, 2.0), (43600, 2.3000000000000003)]
+GUIDE calibration OK (Star(x=0.002417424581934853, y=-1.22908279073215E-4, flux=0.0, hfr=0.0), Star(x=1.4899960659693788E-4, y=0.002807725663945888, flux=0.0, hfr=0.0))
+GUIDE samples [0.14, 0.09, 0.13, 0.07, 0.08, 0.24]
+Dither and guided pair OK
+parked

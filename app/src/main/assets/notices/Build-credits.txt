@@ -1,0 +1,57 @@
+STRATUM 0.32.14 · 2026-12-18 · source and modification record
+
+STRATUM contributors provide the project under GPL-3.0-or-later, without
+warranty. The following notes supplement the upstream notices. They cover
+this snapshot, including adaptations carried forward from earlier releases.
+
+- KStars d7eeb80865481a82e0a88859323a5d5d2d324025, satellite.cpp and
+  satellite.h by Jerome SONRIER, 2009, GPL-2.0-or-later. STRATUM adapted
+  the propagator for a standalone native interface. See orbits.py.
+- Astrometry.net 0.97. STRATUM selects solver components, removes demo
+  material and adjusts cancellation and deadline polling during the build.
+  See native/blind.cmake and tools/trim_astrometry.py. Original headers
+  remain in native/astrometry.tgz.
+- Siril 1.4.5. STRATUM adapts main-cli.c at build time for offline execution,
+  disables Python virtual-environment startup, sets local catalogue paths
+  and applies the system call filter in native/siril/offline.h. This build
+  excludes FFmpeg and FFMS2. See native/siril/compile.py.
+- All eight upstream annotation tables are replaced in the source archive
+  and APK. See Siril-annotations.txt for data licences and attribution.
+  static-notices.zip/catalogues.tsv identifies the replacement files.
+- See Sky-layers.txt for the current line sources and NOTICE.md for
+  converted data, terms and bundled inputs. HTMesh-BSD-3-Clause.txt uses
+  the KStars BSD-3-Clause template with the upstream HTMesh credits.
+  LibRaw-Adobe-MIT.txt uses the SPDX MIT text with the Adobe credit from
+  LibRaw COPYRIGHT. The original source archives retain their own notices.
+  Extra notices in static-notices.zip cover source components, including
+  optional code. Presence there does not imply inclusion in the binary.
+
+AndroidX graphics-path 1.0.1 · Apache-2.0
+Copyright (C) 2006, 2017 The Android Open Source Project
+Copyright 2013, 2022 The Android Open Source Project
+https://developer.android.com/jetpack/androidx/releases/graphics
+https://android.googlesource.com/platform/frameworks/support/+/8a05a22af450d589ef911d772a001a49dcb05b71/graphics/graphics-path
+See materials/android/graphics-path-1.0.1-androidx.tar.gz for native code.
+android-sources.tsv maps Google Maven and Maven Central source artifacts.
+Some compatibility archives are metadata only. The jars do not represent
+complete upstream build trees.
+
+STRATUM glibc 2.44 · see Termux-Android.txt and Termux-glibc-packages-MIT.txt
+https://github.com/termux-pacman/glibc-packages/commit/c2b00b9e5c58d87f548b1793149d389f48bf9bc5
+https://github.com/termux/glibc-packages/actions/runs/31830487126
+STRATUM builds GNU libc 2.44 from source with the Termux Android adaptations.
+The five ELF files are stripped and renamed at packaging time. The GNU
+sources and patch tree are in materials/runtime/termux. See native/glibc
+for the isolated build, package versions and output hashes, reproduced
+in two fresh ARM64 containers. No upstream glibc binary package is used.
+The 2026-08 upstream workflow is historical context only.
+
+- 2026-12-18. STRATUM replaced pixmaps/check_menu.svg and updated
+  src/gui/uifiles/settings_window.ui in the Siril source archive.
+  src/core/icc_default_profiles.h and src/core/icc_profile.c load
+  twelve independent ICC files from STRATUM_ICC_DIR. SirilEngine.kt
+  copies the original files into the temporary private run directory.
+  See Siril-artwork.txt and Siril-profiles.sha256 for terms and hashes.
+
+- STRATUM 0.32.14 adds a per-library source and licence map. Test-only
+  relinking markers are excluded from the tracked binaries.
