@@ -1,6 +1,6 @@
 # STRATUM 层界 · 观测与设备指南
 
-[项目首页](../../README.md) · [观测向导](observing.md) · [相机与导星](CAMERAS.md) · [回放报告](../development/REPORT.md) · [验证数据](../../validation/)
+[项目首页](../../README.md) · [0.32.14 操作手册](MANUAL.md) · [观测向导](observing.md) · [相机与导星](CAMERAS.md) · [回放报告](../development/REPORT.md) · [验证数据](../../validation/)
 
 
 详见 [X-T3 原片传输与取景](X-T3.md)。
@@ -100,3 +100,5 @@ Start with a short FITS capture. Choose a nearby catalog target to solve an imag
 Setup → Photo storage lets you grant access to a device folder. The gallery includes the current folder and app originals. The host folder and prefix are set separately through UPLOAD_SETTINGS. Use phone GPS once at the actual observing site and confirm the fix. This updates only the app site. Tap a device name under Rig to browse its groups and search driver properties.
 
 Add one row per filter and target. Enable GoTo for multiple targets. Select CLIENT, LOCAL or BOTH. LOCAL does not populate the tablet gallery. Export originals before uninstalling. Run supervised. Network loss pauses scheduling and prevents flips and parking. Check outstanding exposures before choosing Received or Retry and manually resuming. Test mount limits, pier-side conventions and recovery on real hardware before relying on automation.
+
+For features added through 0.32.14 — including the on-device Siril 1.4.5 SSF engine, SER frame selection, Gaia XP / SPCC response curves, TAN/SIP mosaics, aperture photometry light curves, orbit/satellite tracking, mount hand controller limits, and the offline license browser — see the [0.32.14 Manual (English summary)](MANUAL.md#english-summary-02903214).

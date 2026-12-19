@@ -8,7 +8,7 @@
 
 STRATUM 把天文摄影的采集和后期处理放在同一台手机或平板上。连接局域网内的 INDI 服务器后，可以规划目标、对极轴、导星和拍摄。已有的 FITS 照片可以直接在设备上校准、配准、叠加和精修。
 
-[观测向导](docs/manuals/observing.md) · [设备与导星](docs/manuals/GUIDE.md) · [操作手册 PDF（0.28）](docs/manuals/STRATUM%20层界%200.28%20·%20操作手册.pdf) · [版本记录](CHANGELOG.md)
+[操作手册（0.32.14）](docs/manuals/MANUAL.md) · [观测向导](docs/manuals/observing.md) · [设备与导星](docs/manuals/GUIDE.md) · [历史手册 PDF（0.28）](docs/manuals/STRATUM%20层界%200.28%20·%20操作手册.pdf) · [版本记录](CHANGELOG.md)
 
 | 深空图像处理 | 本机 Siril 脚本 |
 | --- | --- |

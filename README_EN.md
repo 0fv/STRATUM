@@ -8,7 +8,7 @@ Back up photos and projects before migrating from an older debug build. See [CHA
 
 STRATUM is an astrophotography app for Android phones and tablets. Connect to an INDI server on your local network to plan targets, align the mount, guide and capture exposures. You can also calibrate, align, stack and edit existing FITS images on the device.
 
-[Observing guide](docs/manuals/observing.md) · [Equipment & guiding](docs/manuals/GUIDE.md) · [0.28 manual (PDF)](docs/manuals/STRATUM%20层界%200.28%20·%20操作手册.pdf) · [Version history](CHANGELOG.md)
+[0.32.14 Manual](docs/manuals/MANUAL.md#english-summary-02903214) · [Observing guide](docs/manuals/observing.md) · [Equipment & guiding](docs/manuals/GUIDE.md#english-quick-start) · [0.28 manual archive (PDF)](docs/manuals/STRATUM%20层界%200.28%20·%20操作手册.pdf) · [Version history](CHANGELOG.md)
 
 | Deep-sky processing | Local Siril scripts |
 | --- | --- |
