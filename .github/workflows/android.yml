@@ -31,3 +31,9 @@ jobs:
           export JAVA_HOME="$JAVA_HOME_17_X64"
           export PATH="$JAVA_HOME/bin:$PATH"
           ./tools/verify.sh
+      - name: Verify unsigned release build (R8/ProGuard)
+        run: |
+          export JAVA_HOME="$JAVA_HOME_17_X64"
+          export PATH="$JAVA_HOME/bin:$PATH"
+          ./gradlew --no-daemon --max-workers=2 :app:assembleRelease
+          test -s app/build/outputs/apk/release/app-release-unsigned.apk

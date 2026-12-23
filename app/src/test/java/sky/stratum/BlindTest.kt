@@ -75,4 +75,41 @@ class BlindTest {
             assertEquals(6.0, r[2], .05)
         }
     }
+
+    @Test
+    fun blindBudgetClampsAndExpires() {
+        var nowNs = 1_000_000_000L
+        val budget = BlindBudget(10_000L) { nowNs }
+        assertFalse(budget.expired())
+        assertEquals(6, budget.remainingSeconds(6))
+        assertEquals(-2, budget.remainingSeconds(-2))
+        assertTrue(budget.continueSolving { true })
+        assertFalse(budget.continueSolving { false })
+
+        nowNs += 7_500_000_000L
+        assertFalse(budget.expired())
+        assertEquals(3, budget.remainingSeconds(6))
+        assertEquals(-2, budget.remainingSeconds(-2))
+
+        nowNs += 1_800_000_000L
+        assertEquals(1, budget.remainingSeconds(6))
+        assertEquals(-1, budget.remainingSeconds(-2))
+
+        nowNs += 700_000_000L
+        assertTrue(budget.expired())
+        assertEquals(0, budget.remainingSeconds(6))
+        assertEquals(0, budget.remainingSeconds(-2))
+        assertFalse(budget.continueSolving { true })
+    }
+
+    @Test
+    fun blindBudgetUnlimitedNeverExpires() {
+        var nowNs = 0L
+        val unlimited = BlindBudget(0L) { nowNs }
+        nowNs = 300_000_000_000L
+        assertFalse(unlimited.expired())
+        assertEquals(6, unlimited.remainingSeconds(6))
+        assertEquals(-2, unlimited.remainingSeconds(-2))
+        assertTrue(unlimited.continueSolving { true })
+    }
 }

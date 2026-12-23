@@ -56,6 +56,36 @@ fun Rig.recommendedWidth(): Double {
     return (w * scale / 60).takeIf { it.isFinite() && it > 0 } ?: 110.0
 }
 
+internal const val DEFAULT_BLIND_BUDGET_MS = 60_000L
+internal const val BACKGROUND_BLIND_BUDGET_MS = 30_000L
+
+internal class BlindBudget(
+    val limitMs: Long,
+    private val clockNs: () -> Long = System::nanoTime,
+) {
+    private val startNs = clockNs()
+
+    fun elapsedMs(): Long = max(0L, (clockNs() - startNs) / 1_000_000L)
+
+    fun expired(): Boolean = limitMs > 0L && elapsedMs() >= limitMs
+
+    fun remainingSeconds(requested: Int): Int {
+        if (limitMs <= 0L || requested == 0) return requested
+        val remainingMs = limitMs - elapsedMs()
+        if (remainingMs <= 0L) return 0
+        val cap = max(1, ((remainingMs + 999L) / 1_000L).toInt())
+        return if (requested < 0) -min(-requested, cap) else min(requested, cap)
+    }
+
+    fun continueSolving(active: () -> Boolean): Boolean = active() && !expired()
+}
+
+internal fun Rig.blindBudgetMs(publish: Boolean): Long {
+    val custom = cfg.optional("blindTimeout")?.coerceIn(5.0, 600.0)
+    if (custom != null) return (custom * 1000.0).roundToLong()
+    return if (publish) DEFAULT_BLIND_BUDGET_MS else BACKGROUND_BLIND_BUDGET_MS
+}
+
 // Keep serialized index scans off the viewer and guiding workers.
 private val solveWorker by lazy {
     Executors.newSingleThreadExecutor { task ->
@@ -69,7 +99,11 @@ private val solveGate = Mutex()
 private var verifiedAt = 0L
 
 // Do not use mount coordinates, EXIF/FITS metadata, target or configured image scale.
-suspend fun Rig.blindSolve(frame: Frame = requireNotNull(image) { "FITS" }, publish: Boolean = true): Solution {
+suspend fun Rig.blindSolve(
+    frame: Frame = requireNotNull(image) { "FITS" },
+    publish: Boolean = true,
+    timeoutMs: Long = blindBudgetMs(publish),
+): Solution {
     return solveGate.withLock {
         // Leave a short window between back-to-back background verifications.
         // The first verification and interactive solves have no pacing delay.
@@ -77,14 +111,14 @@ suspend fun Rig.blindSolve(frame: Frame = requireNotNull(image) { "FITS" }, publ
             delay(200L - (System.nanoTime() - verifiedAt) / 1000000L)
         }
         try {
-            withContext(solveWorker) { solveIndexes(frame, publish) }
+            withContext(solveWorker) { solveIndexes(frame, publish, BlindBudget(timeoutMs)) }
         } finally {
             if (!publish) verifiedAt = System.nanoTime()
         }
     }
 }
 
-private suspend fun Rig.solveIndexes(frame: Frame, publish: Boolean): Solution {
+private suspend fun Rig.solveIndexes(frame: Frame, publish: Boolean, budget: BlindBudget): Solution {
     // A new image already invalidates its previous solution at publication.
     // Keep a valid solution visible during a repeated solve of the same image.
     if (publish && blindResult == null) solution = null
@@ -146,11 +180,19 @@ private suspend fun Rig.solveIndexes(frame: Frame, publish: Boolean): Solution {
             for ((i,pair) in candidates.withIndex()) {
                 val (id,index)=pair
                 currentCoroutineContext().ensureActive()
+                val allotted = budget.remainingSeconds(seconds)
+                if (allotted == 0) {
+                    val sec = max(1L, (budget.limitMs + 999L) / 1000L)
+                    log(tr("全天盲解超时", "Blind solve timed out") + " · ${sec}s")
+                    error(tr("盲解超时（${sec}s），请检查星点或增加邻近尺度索引", "Blind solve timed out (${sec}s) · check stars or install adjacent bands"))
+                }
                 log(tr("全天盲解", "Blind solve") + "   ${i+1}/${candidates.size}    " + index.name)
                 val file=File(indexes.dir,index.name)
                 check(file.length()==index.size) { "FITS · " + index.name }
                 val job=currentCoroutineContext().job
-                val raw=Native.blind(file.absolutePath,xy,width,height,seconds) { job.isActive }
+                val raw=Native.blind(file.absolutePath,xy,width,height,allotted) {
+                    budget.continueSolving { job.isActive }
+                }
                 currentCoroutineContext().ensureActive()
                 if(raw==null)continue
                 val result=decodeBlind(raw,id,frame.bin)
@@ -164,6 +206,11 @@ private suspend fun Rig.solveIndexes(frame: Frame, publish: Boolean): Solution {
                 log("WCS   " + result.coordinates())
                 return solutionForFrame
             }
+        }
+        if (budget.expired()) {
+            val sec = max(1L, (budget.limitMs + 999L) / 1000L)
+            log(tr("全天盲解超时", "Blind solve timed out") + " · ${sec}s")
+            error(tr("盲解超时（${sec}s），请检查星点或增加邻近尺度索引", "Blind solve timed out (${sec}s) · check stars or install adjacent bands"))
         }
         error(tr("未匹配，请检查星点或增加邻近尺度索引", "No match · check stars or install adjacent bands"))
     } finally {
